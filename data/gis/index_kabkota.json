@@ -1,0 +1,2612 @@
+[
+  {
+    "id": "32_02",
+    "nama_kabkota": "Sukabumi",
+    "total_desa": 386
+  },
+  {
+    "id": "32_05",
+    "nama_kabkota": "Garut",
+    "total_desa": 442
+  },
+  {
+    "id": "32_06",
+    "nama_kabkota": "Tasikmalaya",
+    "total_desa": 351
+  },
+  {
+    "id": "32_10",
+    "nama_kabkota": "Majalengka",
+    "total_desa": 343
+  },
+  {
+    "id": "32_18",
+    "nama_kabkota": "Pangandaran",
+    "total_desa": 93
+  },
+  {
+    "id": "32_78",
+    "nama_kabkota": "Kota Tasikmalaya",
+    "total_desa": 69
+  },
+  {
+    "id": "32_17",
+    "nama_kabkota": "Bandung Barat",
+    "total_desa": 165
+  },
+  {
+    "id": "32_11",
+    "nama_kabkota": "Sumedang",
+    "total_desa": 277
+  },
+  {
+    "id": "32_72",
+    "nama_kabkota": "Kota Sukabumi",
+    "total_desa": 33
+  },
+  {
+    "id": "32_73",
+    "nama_kabkota": "Kota Bandung",
+    "total_desa": 151
+  },
+  {
+    "id": "32_79",
+    "nama_kabkota": "Kota Banjar",
+    "total_desa": 25
+  },
+  {
+    "id": "51_05",
+    "nama_kabkota": "Klungkung",
+    "total_desa": 59
+  },
+  {
+    "id": "51_07",
+    "nama_kabkota": "Karangasem",
+    "total_desa": 78
+  },
+  {
+    "id": "51_06",
+    "nama_kabkota": "Bangli",
+    "total_desa": 72
+  },
+  {
+    "id": "51_02",
+    "nama_kabkota": "Tabanan",
+    "total_desa": 133
+  },
+  {
+    "id": "51_03",
+    "nama_kabkota": "Badung",
+    "total_desa": 62
+  },
+  {
+    "id": "51_04",
+    "nama_kabkota": "Gianyar",
+    "total_desa": 70
+  },
+  {
+    "id": "51_01",
+    "nama_kabkota": "Jembrana",
+    "total_desa": 51
+  },
+  {
+    "id": "51_08",
+    "nama_kabkota": "Buleleng",
+    "total_desa": 148
+  },
+  {
+    "id": "51_71",
+    "nama_kabkota": "Kota Denpasar",
+    "total_desa": 43
+  },
+  {
+    "id": "52_71",
+    "nama_kabkota": "Kota Mataram",
+    "total_desa": 50
+  },
+  {
+    "id": "52_07",
+    "nama_kabkota": "Sumbawa Barat",
+    "total_desa": 64
+  },
+  {
+    "id": "52_04",
+    "nama_kabkota": "Sumbawa",
+    "total_desa": 165
+  },
+  {
+    "id": "52_02",
+    "nama_kabkota": "Lombok Tengah",
+    "total_desa": 139
+  },
+  {
+    "id": "52_03",
+    "nama_kabkota": "Lombok Timur",
+    "total_desa": 254
+  },
+  {
+    "id": "52_08",
+    "nama_kabkota": "Lombok Utara",
+    "total_desa": 43
+  },
+  {
+    "id": "52_01",
+    "nama_kabkota": "Lombok Barat",
+    "total_desa": 122
+  },
+  {
+    "id": "52_05",
+    "nama_kabkota": "Dompu",
+    "total_desa": 81
+  },
+  {
+    "id": "52_06",
+    "nama_kabkota": "Bima",
+    "total_desa": 191
+  },
+  {
+    "id": "33_02",
+    "nama_kabkota": "Banyumas",
+    "total_desa": 331
+  },
+  {
+    "id": "33_08",
+    "nama_kabkota": "Magelang",
+    "total_desa": 372
+  },
+  {
+    "id": "33_29",
+    "nama_kabkota": "Brebes",
+    "total_desa": 297
+  },
+  {
+    "id": "33_10",
+    "nama_kabkota": "Klaten",
+    "total_desa": 401
+  },
+  {
+    "id": "33_06",
+    "nama_kabkota": "Purworejo",
+    "total_desa": 494
+  },
+  {
+    "id": "33_26",
+    "nama_kabkota": "Pekalongan",
+    "total_desa": 285
+  },
+  {
+    "id": "33_22",
+    "nama_kabkota": "Semarang",
+    "total_desa": 235
+  },
+  {
+    "id": "33_05",
+    "nama_kabkota": "Kebumen",
+    "total_desa": 460
+  },
+  {
+    "id": "33_23",
+    "nama_kabkota": "Temanggung",
+    "total_desa": 289
+  },
+  {
+    "id": "33_21",
+    "nama_kabkota": "Demak",
+    "total_desa": 249
+  },
+  {
+    "id": "33_24",
+    "nama_kabkota": "Kendal",
+    "total_desa": 286
+  },
+  {
+    "id": "33_04",
+    "nama_kabkota": "Banjarnegara",
+    "total_desa": 278
+  },
+  {
+    "id": "33_01",
+    "nama_kabkota": "Cilacap",
+    "total_desa": 284
+  },
+  {
+    "id": "33_74",
+    "nama_kabkota": "Kota Semarang",
+    "total_desa": 177
+  },
+  {
+    "id": "33_09",
+    "nama_kabkota": "Boyolali",
+    "total_desa": 267
+  },
+  {
+    "id": "33_28",
+    "nama_kabkota": "Tegal",
+    "total_desa": 287
+  },
+  {
+    "id": "33_15",
+    "nama_kabkota": "Grobogan",
+    "total_desa": 280
+  },
+  {
+    "id": "33_07",
+    "nama_kabkota": "Wonosobo",
+    "total_desa": 265
+  },
+  {
+    "id": "33_73",
+    "nama_kabkota": "Kota Salatiga",
+    "total_desa": 23
+  },
+  {
+    "id": "33_71",
+    "nama_kabkota": "Kota Magelang",
+    "total_desa": 17
+  },
+  {
+    "id": "32_08",
+    "nama_kabkota": "Kuningan",
+    "total_desa": 376
+  },
+  {
+    "id": "32_03",
+    "nama_kabkota": "Cianjur",
+    "total_desa": 360
+  },
+  {
+    "id": "32_04",
+    "nama_kabkota": "Bandung",
+    "total_desa": 280
+  },
+  {
+    "id": "32_07",
+    "nama_kabkota": "Ciamis",
+    "total_desa": 265
+  },
+  {
+    "id": "34_02",
+    "nama_kabkota": "Bantul",
+    "total_desa": 75
+  },
+  {
+    "id": "34_71",
+    "nama_kabkota": "Kota Yogyakarta",
+    "total_desa": 45
+  },
+  {
+    "id": "34_01",
+    "nama_kabkota": "Kulon Progo",
+    "total_desa": 88
+  },
+  {
+    "id": "34_04",
+    "nama_kabkota": "Sleman",
+    "total_desa": 86
+  },
+  {
+    "id": "34_03",
+    "nama_kabkota": "Gunungkidul",
+    "total_desa": 144
+  },
+  {
+    "id": "33_25",
+    "nama_kabkota": "Batang",
+    "total_desa": 248
+  },
+  {
+    "id": "33_27",
+    "nama_kabkota": "Pemalang",
+    "total_desa": 222
+  },
+  {
+    "id": "33_03",
+    "nama_kabkota": "Purbalingga",
+    "total_desa": 239
+  },
+  {
+    "id": "35_25",
+    "nama_kabkota": "Gresik",
+    "total_desa": 356
+  },
+  {
+    "id": "35_06",
+    "nama_kabkota": "Kediri",
+    "total_desa": 344
+  },
+  {
+    "id": "35_29",
+    "nama_kabkota": "Sumenep",
+    "total_desa": 334
+  },
+  {
+    "id": "35_27",
+    "nama_kabkota": "Sampang",
+    "total_desa": 186
+  },
+  {
+    "id": "35_12",
+    "nama_kabkota": "Situbondo",
+    "total_desa": 136
+  },
+  {
+    "id": "35_78",
+    "nama_kabkota": "Kota Surabaya",
+    "total_desa": 154
+  },
+  {
+    "id": "35_09",
+    "nama_kabkota": "Jember",
+    "total_desa": 248
+  },
+  {
+    "id": "35_28",
+    "nama_kabkota": "Pamekasan",
+    "total_desa": 189
+  },
+  {
+    "id": "35_17",
+    "nama_kabkota": "Jombang",
+    "total_desa": 306
+  },
+  {
+    "id": "35_26",
+    "nama_kabkota": "Bangkalan",
+    "total_desa": 281
+  },
+  {
+    "id": "35_10",
+    "nama_kabkota": "Banyuwangi",
+    "total_desa": 217
+  },
+  {
+    "id": "35_11",
+    "nama_kabkota": "Bondowoso",
+    "total_desa": 219
+  },
+  {
+    "id": "35_14",
+    "nama_kabkota": "Pasuruan",
+    "total_desa": 365
+  },
+  {
+    "id": "35_22",
+    "nama_kabkota": "Bojonegoro",
+    "total_desa": 430
+  },
+  {
+    "id": "35_13",
+    "nama_kabkota": "Probolinggo",
+    "total_desa": 330
+  },
+  {
+    "id": "35_20",
+    "nama_kabkota": "Magetan",
+    "total_desa": 235
+  },
+  {
+    "id": "35_08",
+    "nama_kabkota": "Lumajang",
+    "total_desa": 205
+  },
+  {
+    "id": "35_07",
+    "nama_kabkota": "Malang",
+    "total_desa": 390
+  },
+  {
+    "id": "35_05",
+    "nama_kabkota": "Blitar",
+    "total_desa": 248
+  },
+  {
+    "id": "35_15",
+    "nama_kabkota": "Sidoarjo",
+    "total_desa": 353
+  },
+  {
+    "id": "35_24",
+    "nama_kabkota": "Lamongan",
+    "total_desa": 474
+  },
+  {
+    "id": "35_04",
+    "nama_kabkota": "Tulungagung",
+    "total_desa": 272
+  },
+  {
+    "id": "35_01",
+    "nama_kabkota": "Pacitan",
+    "total_desa": 171
+  },
+  {
+    "id": "35_16",
+    "nama_kabkota": "Mojokerto",
+    "total_desa": 304
+  },
+  {
+    "id": "35_18",
+    "nama_kabkota": "Nganjuk",
+    "total_desa": 284
+  },
+  {
+    "id": "35_02",
+    "nama_kabkota": "Ponorogo",
+    "total_desa": 307
+  },
+  {
+    "id": "35_21",
+    "nama_kabkota": "Ngawi",
+    "total_desa": 217
+  },
+  {
+    "id": "35_19",
+    "nama_kabkota": "Madiun",
+    "total_desa": 206
+  },
+  {
+    "id": "35_75",
+    "nama_kabkota": "Kota Pasuruan",
+    "total_desa": 34
+  },
+  {
+    "id": "35_76",
+    "nama_kabkota": "Kota Mojokerto",
+    "total_desa": 18
+  },
+  {
+    "id": "35_71",
+    "nama_kabkota": "Kota Kediri",
+    "total_desa": 46
+  },
+  {
+    "id": "35_03",
+    "nama_kabkota": "Trenggalek",
+    "total_desa": 157
+  },
+  {
+    "id": "35_23",
+    "nama_kabkota": "Tuban",
+    "total_desa": 328
+  },
+  {
+    "id": "35_77",
+    "nama_kabkota": "Kota Madiun",
+    "total_desa": 27
+  },
+  {
+    "id": "35_79",
+    "nama_kabkota": "Kota Batu",
+    "total_desa": 24
+  },
+  {
+    "id": "35_72",
+    "nama_kabkota": "Kota Blitar",
+    "total_desa": 21
+  },
+  {
+    "id": "35_74",
+    "nama_kabkota": "Kota Probolinggo",
+    "total_desa": 29
+  },
+  {
+    "id": "35_73",
+    "nama_kabkota": "Kota Malang",
+    "total_desa": 57
+  },
+  {
+    "id": "33_16",
+    "nama_kabkota": "Blora",
+    "total_desa": 295
+  },
+  {
+    "id": "33_11",
+    "nama_kabkota": "Sukoharjo",
+    "total_desa": 167
+  },
+  {
+    "id": "33_13",
+    "nama_kabkota": "Karanganyar",
+    "total_desa": 177
+  },
+  {
+    "id": "33_14",
+    "nama_kabkota": "Sragen",
+    "total_desa": 208
+  },
+  {
+    "id": "33_12",
+    "nama_kabkota": "Wonogiri",
+    "total_desa": 294
+  },
+  {
+    "id": "33_18",
+    "nama_kabkota": "Pati",
+    "total_desa": 406
+  },
+  {
+    "id": "33_72",
+    "nama_kabkota": "Kota Surakarta",
+    "total_desa": 54
+  },
+  {
+    "id": "73_10",
+    "nama_kabkota": "Pangkajene Kepulauan",
+    "total_desa": 103
+  },
+  {
+    "id": "52_0452_07",
+    "nama_kabkota": "Sumbawa/Sumbawa Barat",
+    "total_desa": 1
+  },
+  {
+    "id": "13_09",
+    "nama_kabkota": "Kepulauan Mentawai",
+    "total_desa": 43
+  },
+  {
+    "id": "15_03",
+    "nama_kabkota": "Sarolangun",
+    "total_desa": 158
+  },
+  {
+    "id": "15_02",
+    "nama_kabkota": "Merangin",
+    "total_desa": 215
+  },
+  {
+    "id": "35_--",
+    "nama_kabkota": null,
+    "total_desa": 1
+  },
+  {
+    "id": "18_08",
+    "nama_kabkota": "Way Kanan",
+    "total_desa": 227
+  },
+  {
+    "id": "18_71",
+    "nama_kabkota": "Kota Bandar Lampung",
+    "total_desa": 126
+  },
+  {
+    "id": "18_13",
+    "nama_kabkota": "Pesisir Barat",
+    "total_desa": 118
+  },
+  {
+    "id": "18_04",
+    "nama_kabkota": "Lampung Barat",
+    "total_desa": 136
+  },
+  {
+    "id": "18_06",
+    "nama_kabkota": "Tanggamus",
+    "total_desa": 302
+  },
+  {
+    "id": "18_11",
+    "nama_kabkota": "Mesuji",
+    "total_desa": 105
+  },
+  {
+    "id": "18_72",
+    "nama_kabkota": "Kota Metro",
+    "total_desa": 22
+  },
+  {
+    "id": "18_01",
+    "nama_kabkota": "Lampung Selatan",
+    "total_desa": 260
+  },
+  {
+    "id": "18_02",
+    "nama_kabkota": "Lampung Tengah",
+    "total_desa": 311
+  },
+  {
+    "id": "18_03",
+    "nama_kabkota": "Lampung Utara",
+    "total_desa": 247
+  },
+  {
+    "id": "18_09",
+    "nama_kabkota": "Pesawaran",
+    "total_desa": 144
+  },
+  {
+    "id": "18_05",
+    "nama_kabkota": "Tulang Bawang",
+    "total_desa": 151
+  },
+  {
+    "id": "18_07",
+    "nama_kabkota": "Lampung Timur",
+    "total_desa": 264
+  },
+  {
+    "id": "18_12",
+    "nama_kabkota": "Tulang Bawang Barat",
+    "total_desa": 96
+  },
+  {
+    "id": "18_10",
+    "nama_kabkota": "Pringsewu",
+    "total_desa": 131
+  },
+  {
+    "id": "16_71",
+    "nama_kabkota": "Kota Palembang",
+    "total_desa": 107
+  },
+  {
+    "id": "16_04",
+    "nama_kabkota": "Lahat",
+    "total_desa": 378
+  },
+  {
+    "id": "16_02",
+    "nama_kabkota": "Ogan Komering Ilir",
+    "total_desa": 327
+  },
+  {
+    "id": "16_08",
+    "nama_kabkota": "Ogan Komering Ulu Timur",
+    "total_desa": 312
+  },
+  {
+    "id": "16_72",
+    "nama_kabkota": "Kota Pagar Alam",
+    "total_desa": 35
+  },
+  {
+    "id": "16_09",
+    "nama_kabkota": "Ogan Komering Ulu Selatan",
+    "total_desa": 259
+  },
+  {
+    "id": "16_03",
+    "nama_kabkota": "Muara Enim",
+    "total_desa": 255
+  },
+  {
+    "id": "16_06",
+    "nama_kabkota": "Musi Banyuasin",
+    "total_desa": 240
+  },
+  {
+    "id": "16_07",
+    "nama_kabkota": "Banyuasin",
+    "total_desa": 305
+  },
+  {
+    "id": "16_05",
+    "nama_kabkota": "Musi Rawas",
+    "total_desa": 199
+  },
+  {
+    "id": "16_13",
+    "nama_kabkota": "Musi Rawas Utara",
+    "total_desa": 89
+  },
+  {
+    "id": "16_01",
+    "nama_kabkota": "Ogan Komering Ulu",
+    "total_desa": 157
+  },
+  {
+    "id": "16_12",
+    "nama_kabkota": "Penukal Abab Lematang Ilir",
+    "total_desa": 71
+  },
+  {
+    "id": "16_11",
+    "nama_kabkota": "Empat Lawang",
+    "total_desa": 156
+  },
+  {
+    "id": "16_73",
+    "nama_kabkota": "Kota Lubuk Linggau",
+    "total_desa": 72
+  },
+  {
+    "id": "16_74",
+    "nama_kabkota": "Kota Prabumulih",
+    "total_desa": 37
+  },
+  {
+    "id": "16_10",
+    "nama_kabkota": "Ogan Ilir",
+    "total_desa": 241
+  },
+  {
+    "id": "17_06",
+    "nama_kabkota": "Muko Muko",
+    "total_desa": 151
+  },
+  {
+    "id": "17_02",
+    "nama_kabkota": "Rejang Lebong",
+    "total_desa": 156
+  },
+  {
+    "id": "17_08",
+    "nama_kabkota": "Kepahiang",
+    "total_desa": 117
+  },
+  {
+    "id": "17_01",
+    "nama_kabkota": "Bengkulu Selatan",
+    "total_desa": 158
+  },
+  {
+    "id": "17_03",
+    "nama_kabkota": "Bengkulu Utara",
+    "total_desa": 221
+  },
+  {
+    "id": "17_04",
+    "nama_kabkota": "Kaur",
+    "total_desa": 195
+  },
+  {
+    "id": "17_09",
+    "nama_kabkota": "Bengkulu Tengah",
+    "total_desa": 143
+  },
+  {
+    "id": "17_05",
+    "nama_kabkota": "Seluma",
+    "total_desa": 202
+  },
+  {
+    "id": "17_71",
+    "nama_kabkota": "Kota Bengkulu",
+    "total_desa": 67
+  },
+  {
+    "id": "17_07",
+    "nama_kabkota": "Lebong",
+    "total_desa": 104
+  },
+  {
+    "id": "36_01",
+    "nama_kabkota": "Pandeglang",
+    "total_desa": 339
+  },
+  {
+    "id": "36_04",
+    "nama_kabkota": "Serang",
+    "total_desa": 326
+  },
+  {
+    "id": "36_02",
+    "nama_kabkota": "Lebak",
+    "total_desa": 345
+  },
+  {
+    "id": "19_02",
+    "nama_kabkota": "Belitung",
+    "total_desa": 49
+  },
+  {
+    "id": "19_06",
+    "nama_kabkota": "Belitung Timur",
+    "total_desa": 41
+  },
+  {
+    "id": "19_03",
+    "nama_kabkota": "Bangka Selatan",
+    "total_desa": 53
+  },
+  {
+    "id": "19_04",
+    "nama_kabkota": "Bangka Tengah",
+    "total_desa": 63
+  },
+  {
+    "id": "36_03",
+    "nama_kabkota": "Tangerang",
+    "total_desa": 274
+  },
+  {
+    "id": "36_74",
+    "nama_kabkota": "Kota Tangerang Selatan",
+    "total_desa": 54
+  },
+  {
+    "id": "36_72",
+    "nama_kabkota": "Kota Cilegon",
+    "total_desa": 43
+  },
+  {
+    "id": "36_73",
+    "nama_kabkota": "Kota Serang",
+    "total_desa": 67
+  },
+  {
+    "id": "32_12",
+    "nama_kabkota": "Indramayu",
+    "total_desa": 317
+  },
+  {
+    "id": "32_09",
+    "nama_kabkota": "Cirebon",
+    "total_desa": 424
+  },
+  {
+    "id": "32_74",
+    "nama_kabkota": "Kota Cirebon",
+    "total_desa": 22
+  },
+  {
+    "id": "32_76",
+    "nama_kabkota": "Kota Depok",
+    "total_desa": 63
+  },
+  {
+    "id": "32_15",
+    "nama_kabkota": "Karawang",
+    "total_desa": 309
+  },
+  {
+    "id": "32_14",
+    "nama_kabkota": "Purwakarta",
+    "total_desa": 192
+  },
+  {
+    "id": "32_01",
+    "nama_kabkota": "Bogor",
+    "total_desa": 435
+  },
+  {
+    "id": "32_77",
+    "nama_kabkota": "Kota Cimahi",
+    "total_desa": 15
+  },
+  {
+    "id": "32_75",
+    "nama_kabkota": "Kota Bekasi",
+    "total_desa": 56
+  },
+  {
+    "id": "32_71",
+    "nama_kabkota": "Kota Bogor",
+    "total_desa": 68
+  },
+  {
+    "id": "32_13",
+    "nama_kabkota": "Subang",
+    "total_desa": 253
+  },
+  {
+    "id": "32_16",
+    "nama_kabkota": "Bekasi",
+    "total_desa": 187
+  },
+  {
+    "id": "31_72",
+    "nama_kabkota": "Kota Administrasi Jakarta Utara",
+    "total_desa": 31
+  },
+  {
+    "id": "31_73",
+    "nama_kabkota": "Kota Administrasi Jakarta Barat",
+    "total_desa": 56
+  },
+  {
+    "id": "31_75",
+    "nama_kabkota": "Kota Administrasi Jakarta Timur",
+    "total_desa": 65
+  },
+  {
+    "id": "31_74",
+    "nama_kabkota": "Kota Administrasi Jakarta Selatan",
+    "total_desa": 65
+  },
+  {
+    "id": "31_71",
+    "nama_kabkota": "Kota Administrasi Jakarta Pusat",
+    "total_desa": 44
+  },
+  {
+    "id": "31_01",
+    "nama_kabkota": "Administrasi Kepulauan Seribu",
+    "total_desa": 6
+  },
+  {
+    "id": "33_19",
+    "nama_kabkota": "Kudus",
+    "total_desa": 132
+  },
+  {
+    "id": "33_17",
+    "nama_kabkota": "Rembang",
+    "total_desa": 294
+  },
+  {
+    "id": "33_20",
+    "nama_kabkota": "Jepara",
+    "total_desa": 195
+  },
+  {
+    "id": "33_75",
+    "nama_kabkota": "Kota Pekalongan",
+    "total_desa": 27
+  },
+  {
+    "id": "63_05",
+    "nama_kabkota": "Tapin",
+    "total_desa": 135
+  },
+  {
+    "id": "63_03",
+    "nama_kabkota": "Banjar",
+    "total_desa": 290
+  },
+  {
+    "id": "63_07",
+    "nama_kabkota": "Hulu Sungai Tengah",
+    "total_desa": 169
+  },
+  {
+    "id": "61_04",
+    "nama_kabkota": "Ketapang",
+    "total_desa": 262
+  },
+  {
+    "id": "63_10",
+    "nama_kabkota": "Tanah Bumbu",
+    "total_desa": 150
+  },
+  {
+    "id": "63_71",
+    "nama_kabkota": "Kota Banjarmasin",
+    "total_desa": 52
+  },
+  {
+    "id": "63_02",
+    "nama_kabkota": "Kotabaru",
+    "total_desa": 203
+  },
+  {
+    "id": "63_01",
+    "nama_kabkota": "Tanah Laut",
+    "total_desa": 135
+  },
+  {
+    "id": "63_06",
+    "nama_kabkota": "Hulu Sungai Selatan",
+    "total_desa": 148
+  },
+  {
+    "id": "63_08",
+    "nama_kabkota": "Hulu Sungai Utara",
+    "total_desa": 219
+  },
+  {
+    "id": "63_04",
+    "nama_kabkota": "Barito Kuala",
+    "total_desa": 201
+  },
+  {
+    "id": "62_03",
+    "nama_kabkota": "Kapuas",
+    "total_desa": 231
+  },
+  {
+    "id": "62_11",
+    "nama_kabkota": "Pulang Pisau",
+    "total_desa": 99
+  },
+  {
+    "id": "62_02",
+    "nama_kabkota": "Kotawaringin Timur",
+    "total_desa": 185
+  },
+  {
+    "id": "62_01",
+    "nama_kabkota": "Kotawaringin Barat",
+    "total_desa": 94
+  },
+  {
+    "id": "62_07",
+    "nama_kabkota": "Seruyan",
+    "total_desa": 100
+  },
+  {
+    "id": "62_06",
+    "nama_kabkota": "Katingan",
+    "total_desa": 161
+  },
+  {
+    "id": "63_72",
+    "nama_kabkota": "Kota Banjarbaru",
+    "total_desa": 20
+  },
+  {
+    "id": "63_11",
+    "nama_kabkota": "Balangan",
+    "total_desa": 157
+  },
+  {
+    "id": "62_08",
+    "nama_kabkota": "Sukamara",
+    "total_desa": 32
+  },
+  {
+    "id": "33_76",
+    "nama_kabkota": "Kota Tegal",
+    "total_desa": 27
+  },
+  {
+    "id": "53_05",
+    "nama_kabkota": "Alor",
+    "total_desa": 175
+  },
+  {
+    "id": "53_04",
+    "nama_kabkota": "Belu",
+    "total_desa": 81
+  },
+  {
+    "id": "53_01",
+    "nama_kabkota": "Kupang",
+    "total_desa": 177
+  },
+  {
+    "id": "53_02",
+    "nama_kabkota": "Timor Tengah Selatan",
+    "total_desa": 278
+  },
+  {
+    "id": "53_06",
+    "nama_kabkota": "Flores Timur",
+    "total_desa": 250
+  },
+  {
+    "id": "53_14",
+    "nama_kabkota": "Rote Ndao",
+    "total_desa": 119
+  },
+  {
+    "id": "53_19",
+    "nama_kabkota": "Manggarai Timur",
+    "total_desa": 176
+  },
+  {
+    "id": "53_08",
+    "nama_kabkota": "Ende",
+    "total_desa": 278
+  },
+  {
+    "id": "53_15",
+    "nama_kabkota": "Manggarai Barat",
+    "total_desa": 169
+  },
+  {
+    "id": "53_21",
+    "nama_kabkota": "Malaka",
+    "total_desa": 127
+  },
+  {
+    "id": "53_12",
+    "nama_kabkota": "Sumba Barat",
+    "total_desa": 74
+  },
+  {
+    "id": "53_09",
+    "nama_kabkota": "Ngada",
+    "total_desa": 151
+  },
+  {
+    "id": "53_16",
+    "nama_kabkota": "Nagekeo",
+    "total_desa": 113
+  },
+  {
+    "id": "53_71",
+    "nama_kabkota": "Kota Kupang",
+    "total_desa": 51
+  },
+  {
+    "id": "53_03",
+    "nama_kabkota": "Timor Tengah Utara",
+    "total_desa": 192
+  },
+  {
+    "id": "53_17",
+    "nama_kabkota": "Sumba Tengah",
+    "total_desa": 65
+  },
+  {
+    "id": "53_20",
+    "nama_kabkota": "Sabu Raijua",
+    "total_desa": 63
+  },
+  {
+    "id": "53_10",
+    "nama_kabkota": "Manggarai",
+    "total_desa": 171
+  },
+  {
+    "id": "53_13",
+    "nama_kabkota": "Lembata",
+    "total_desa": 151
+  },
+  {
+    "id": "53_07",
+    "nama_kabkota": "Sikka",
+    "total_desa": 160
+  },
+  {
+    "id": "53_11",
+    "nama_kabkota": "Sumba Timur",
+    "total_desa": 156
+  },
+  {
+    "id": "53_18",
+    "nama_kabkota": "Sumba Barat Daya",
+    "total_desa": 175
+  },
+  {
+    "id": "62_04",
+    "nama_kabkota": "Barito Selatan",
+    "total_desa": 93
+  },
+  {
+    "id": "81_08",
+    "nama_kabkota": "Maluku Barat Daya",
+    "total_desa": 118
+  },
+  {
+    "id": "52_72",
+    "nama_kabkota": "Kota Bima",
+    "total_desa": 41
+  },
+  {
+    "id": "73_15",
+    "nama_kabkota": "Pinrang",
+    "total_desa": 108
+  },
+  {
+    "id": "73_13",
+    "nama_kabkota": "Wajo",
+    "total_desa": 190
+  },
+  {
+    "id": "73_05",
+    "nama_kabkota": "Takalar",
+    "total_desa": 100
+  },
+  {
+    "id": "73_07",
+    "nama_kabkota": "Sinjai",
+    "total_desa": 80
+  },
+  {
+    "id": "73_01",
+    "nama_kabkota": "Kepulauan Selayar",
+    "total_desa": 88
+  },
+  {
+    "id": "73_04",
+    "nama_kabkota": "Jeneponto",
+    "total_desa": 113
+  },
+  {
+    "id": "73_06",
+    "nama_kabkota": "Gowa",
+    "total_desa": 167
+  },
+  {
+    "id": "73_12",
+    "nama_kabkota": "Soppeng",
+    "total_desa": 70
+  },
+  {
+    "id": "73_16",
+    "nama_kabkota": "Enrekang",
+    "total_desa": 129
+  },
+  {
+    "id": "73_02",
+    "nama_kabkota": "Bulukumba",
+    "total_desa": 136
+  },
+  {
+    "id": "73_17",
+    "nama_kabkota": "Luwu",
+    "total_desa": 227
+  },
+  {
+    "id": "73_03",
+    "nama_kabkota": "Bantaeng",
+    "total_desa": 67
+  },
+  {
+    "id": "73_09",
+    "nama_kabkota": "Maros",
+    "total_desa": 104
+  },
+  {
+    "id": "73_24",
+    "nama_kabkota": "Luwu Timur",
+    "total_desa": 127
+  },
+  {
+    "id": "73_22",
+    "nama_kabkota": "Luwu Utara",
+    "total_desa": 172
+  },
+  {
+    "id": "73_18",
+    "nama_kabkota": "Tana Toraja",
+    "total_desa": 159
+  },
+  {
+    "id": "73_11",
+    "nama_kabkota": "Barru",
+    "total_desa": 55
+  },
+  {
+    "id": "73_14",
+    "nama_kabkota": "Sidenreng Rappang",
+    "total_desa": 106
+  },
+  {
+    "id": "73_71",
+    "nama_kabkota": "Kota Makassar",
+    "total_desa": 153
+  },
+  {
+    "id": "73_72",
+    "nama_kabkota": "Kota Pare Pare",
+    "total_desa": 22
+  },
+  {
+    "id": "73_--",
+    "nama_kabkota": null,
+    "total_desa": 1
+  },
+  {
+    "id": "73_73",
+    "nama_kabkota": "Kota Palopo",
+    "total_desa": 49
+  },
+  {
+    "id": "81_03",
+    "nama_kabkota": "Kepulauan Tanimbar",
+    "total_desa": 83
+  },
+  {
+    "id": "91_01",
+    "nama_kabkota": "Merauke",
+    "total_desa": 190
+  },
+  {
+    "id": "91_17",
+    "nama_kabkota": "Mappi",
+    "total_desa": 164
+  },
+  {
+    "id": "81_06",
+    "nama_kabkota": "Seram Bagian Barat",
+    "total_desa": 92
+  },
+  {
+    "id": "81_01",
+    "nama_kabkota": "Maluku Tengah",
+    "total_desa": 192
+  },
+  {
+    "id": "81_05",
+    "nama_kabkota": "Seram Bagian Timur",
+    "total_desa": 198
+  },
+  {
+    "id": "81_04",
+    "nama_kabkota": "Buru",
+    "total_desa": 82
+  },
+  {
+    "id": "81_09",
+    "nama_kabkota": "Buru Selatan",
+    "total_desa": 79
+  },
+  {
+    "id": "81_71",
+    "nama_kabkota": "Kota Ambon",
+    "total_desa": 50
+  },
+  {
+    "id": "76_05",
+    "nama_kabkota": "Majene",
+    "total_desa": 82
+  },
+  {
+    "id": "76_02",
+    "nama_kabkota": "Mamuju",
+    "total_desa": 101
+  },
+  {
+    "id": "76_04",
+    "nama_kabkota": "Polewali Mandar",
+    "total_desa": 167
+  },
+  {
+    "id": "76_03",
+    "nama_kabkota": "Mamasa",
+    "total_desa": 181
+  },
+  {
+    "id": "91_18",
+    "nama_kabkota": "Asmat",
+    "total_desa": 221
+  },
+  {
+    "id": "91_09",
+    "nama_kabkota": "Mimika",
+    "total_desa": 152
+  },
+  {
+    "id": "91_23",
+    "nama_kabkota": "Lanny Jaya",
+    "total_desa": 355
+  },
+  {
+    "id": "91_14",
+    "nama_kabkota": "Tolikara",
+    "total_desa": 545
+  },
+  {
+    "id": "91_07",
+    "nama_kabkota": "Puncak Jaya",
+    "total_desa": 302
+  },
+  {
+    "id": "91_22",
+    "nama_kabkota": "Yalimo",
+    "total_desa": 300
+  },
+  {
+    "id": "91_25",
+    "nama_kabkota": "Puncak",
+    "total_desa": 206
+  },
+  {
+    "id": "91_16",
+    "nama_kabkota": "Boven Digoel",
+    "total_desa": 112
+  },
+  {
+    "id": "92_07",
+    "nama_kabkota": "Teluk Wondama",
+    "total_desa": 76
+  },
+  {
+    "id": "91_13",
+    "nama_kabkota": "Yahukimo",
+    "total_desa": 511
+  },
+  {
+    "id": "91_11",
+    "nama_kabkota": "Keerom",
+    "total_desa": 91
+  },
+  {
+    "id": "91_08",
+    "nama_kabkota": "Paniai",
+    "total_desa": 220
+  },
+  {
+    "id": "92_03",
+    "nama_kabkota": "Fak Fak",
+    "total_desa": 149
+  },
+  {
+    "id": "91_02",
+    "nama_kabkota": "Jayawijaya",
+    "total_desa": 332
+  },
+  {
+    "id": "91_27",
+    "nama_kabkota": "Intan Jaya",
+    "total_desa": 97
+  },
+  {
+    "id": "91_24",
+    "nama_kabkota": "Nduga",
+    "total_desa": 248
+  },
+  {
+    "id": "91_71",
+    "nama_kabkota": "Kota Jayapura",
+    "total_desa": 39
+  },
+  {
+    "id": "91_12",
+    "nama_kabkota": "Pegunungan Bintang",
+    "total_desa": 277
+  },
+  {
+    "id": "91_26",
+    "nama_kabkota": "Dogiyai",
+    "total_desa": 79
+  },
+  {
+    "id": "91_04",
+    "nama_kabkota": "Nabire",
+    "total_desa": 85
+  },
+  {
+    "id": "92_06",
+    "nama_kabkota": "Teluk Bintuni",
+    "total_desa": 117
+  },
+  {
+    "id": "91_21",
+    "nama_kabkota": "Mamberamo Tengah",
+    "total_desa": 59
+  },
+  {
+    "id": "91_15",
+    "nama_kabkota": "Waropen",
+    "total_desa": 116
+  },
+  {
+    "id": "91_03",
+    "nama_kabkota": "Jayapura",
+    "total_desa": 144
+  },
+  {
+    "id": "91_28",
+    "nama_kabkota": "Deiyai",
+    "total_desa": 68
+  },
+  {
+    "id": "92_08",
+    "nama_kabkota": "Kaimana",
+    "total_desa": 86
+  },
+  {
+    "id": "91_20",
+    "nama_kabkota": "Mamberamo Raya",
+    "total_desa": 60
+  },
+  {
+    "id": "73_26",
+    "nama_kabkota": "Toraja Utara",
+    "total_desa": 151
+  },
+  {
+    "id": "73_08",
+    "nama_kabkota": "Bone",
+    "total_desa": 372
+  },
+  {
+    "id": "72_06",
+    "nama_kabkota": "Morowali",
+    "total_desa": 133
+  },
+  {
+    "id": "74_13",
+    "nama_kabkota": "Muna Barat",
+    "total_desa": 86
+  },
+  {
+    "id": "74_02",
+    "nama_kabkota": "Konawe",
+    "total_desa": 347
+  },
+  {
+    "id": "74_05",
+    "nama_kabkota": "Konawe Selatan",
+    "total_desa": 351
+  },
+  {
+    "id": "74_09",
+    "nama_kabkota": "Konawe Utara",
+    "total_desa": 170
+  },
+  {
+    "id": "74_11",
+    "nama_kabkota": "Kolaka Timur",
+    "total_desa": 133
+  },
+  {
+    "id": "74_08",
+    "nama_kabkota": "Kolaka Utara",
+    "total_desa": 133
+  },
+  {
+    "id": "74_14",
+    "nama_kabkota": "Buton Tengah",
+    "total_desa": 77
+  },
+  {
+    "id": "74_06",
+    "nama_kabkota": "Bombana",
+    "total_desa": 143
+  },
+  {
+    "id": "74_01",
+    "nama_kabkota": "Kolaka",
+    "total_desa": 135
+  },
+  {
+    "id": "74_07",
+    "nama_kabkota": "Wakatobi",
+    "total_desa": 101
+  },
+  {
+    "id": "74_04",
+    "nama_kabkota": "Buton",
+    "total_desa": 95
+  },
+  {
+    "id": "74_12",
+    "nama_kabkota": "Konawe Kepulauan",
+    "total_desa": 96
+  },
+  {
+    "id": "74_15",
+    "nama_kabkota": "Buton Selatan",
+    "total_desa": 70
+  },
+  {
+    "id": "74_03",
+    "nama_kabkota": "Muna",
+    "total_desa": 150
+  },
+  {
+    "id": "74_10",
+    "nama_kabkota": "Buton Utara",
+    "total_desa": 90
+  },
+  {
+    "id": "74_71",
+    "nama_kabkota": "Kota Kendari",
+    "total_desa": 64
+  },
+  {
+    "id": "74_72",
+    "nama_kabkota": "Kota Bau Bau",
+    "total_desa": 43
+  },
+  {
+    "id": "81_02",
+    "nama_kabkota": "Maluku Tenggara",
+    "total_desa": 191
+  },
+  {
+    "id": "81_07",
+    "nama_kabkota": "Kepulauan Aru",
+    "total_desa": 119
+  },
+  {
+    "id": "81_72",
+    "nama_kabkota": "Kota Tual",
+    "total_desa": 30
+  },
+  {
+    "id": "21_71",
+    "nama_kabkota": "Kota Batam",
+    "total_desa": 64
+  },
+  {
+    "id": "15_01",
+    "nama_kabkota": "Kerinci",
+    "total_desa": 287
+  },
+  {
+    "id": "15_09",
+    "nama_kabkota": "Tebo",
+    "total_desa": 112
+  },
+  {
+    "id": "15_72",
+    "nama_kabkota": "Kota Sungai Penuh",
+    "total_desa": 69
+  },
+  {
+    "id": "15_06",
+    "nama_kabkota": "Tanjung Jabung Barat",
+    "total_desa": 134
+  },
+  {
+    "id": "15_05",
+    "nama_kabkota": "Muaro Jambi",
+    "total_desa": 155
+  },
+  {
+    "id": "15_08",
+    "nama_kabkota": "Bungo",
+    "total_desa": 153
+  },
+  {
+    "id": "15_71",
+    "nama_kabkota": "Kota Jambi",
+    "total_desa": 62
+  },
+  {
+    "id": "21_01",
+    "nama_kabkota": "Bintan",
+    "total_desa": 51
+  },
+  {
+    "id": "21_02",
+    "nama_kabkota": "Karimun",
+    "total_desa": 71
+  },
+  {
+    "id": "15_04",
+    "nama_kabkota": "Batanghari",
+    "total_desa": 124
+  },
+  {
+    "id": "15_07",
+    "nama_kabkota": "Tanjung Jabung Timur",
+    "total_desa": 93
+  },
+  {
+    "id": "21_04",
+    "nama_kabkota": "Lingga",
+    "total_desa": 82
+  },
+  {
+    "id": "21_72",
+    "nama_kabkota": "Kota Tanjung Pinang",
+    "total_desa": 18
+  },
+  {
+    "id": "13_11",
+    "nama_kabkota": "Solok Selatan",
+    "total_desa": 39
+  },
+  {
+    "id": "13_10",
+    "nama_kabkota": "Dharmasraya",
+    "total_desa": 52
+  },
+  {
+    "id": "14_71",
+    "nama_kabkota": "Kota Pekanbaru",
+    "total_desa": 83
+  },
+  {
+    "id": "13_12",
+    "nama_kabkota": "Pasaman Barat",
+    "total_desa": 19
+  },
+  {
+    "id": "13_08",
+    "nama_kabkota": "Pasaman",
+    "total_desa": 37
+  },
+  {
+    "id": "13_03",
+    "nama_kabkota": "Sijunjung",
+    "total_desa": 62
+  },
+  {
+    "id": "13_04",
+    "nama_kabkota": "Tanah Datar",
+    "total_desa": 75
+  },
+  {
+    "id": "13_02",
+    "nama_kabkota": "Solok",
+    "total_desa": 74
+  },
+  {
+    "id": "13_71",
+    "nama_kabkota": "Kota Padang",
+    "total_desa": 104
+  },
+  {
+    "id": "13_05",
+    "nama_kabkota": "Padang Pariaman",
+    "total_desa": 103
+  },
+  {
+    "id": "14_04",
+    "nama_kabkota": "Indragiri Hilir",
+    "total_desa": 236
+  },
+  {
+    "id": "14_09",
+    "nama_kabkota": "Kuantan Singingi",
+    "total_desa": 229
+  },
+  {
+    "id": "14_05",
+    "nama_kabkota": "Pelalawan",
+    "total_desa": 118
+  },
+  {
+    "id": "13_01",
+    "nama_kabkota": "Pesisir Selatan",
+    "total_desa": 182
+  },
+  {
+    "id": "14_07",
+    "nama_kabkota": "Rokan Hilir",
+    "total_desa": 185
+  },
+  {
+    "id": "14_03",
+    "nama_kabkota": "Bengkalis",
+    "total_desa": 155
+  },
+  {
+    "id": "14_02",
+    "nama_kabkota": "Indragiri Hulu",
+    "total_desa": 194
+  },
+  {
+    "id": "14_06",
+    "nama_kabkota": "Rokan Hulu",
+    "total_desa": 145
+  },
+  {
+    "id": "13_77",
+    "nama_kabkota": "Kota Pariaman",
+    "total_desa": 71
+  },
+  {
+    "id": "14_01",
+    "nama_kabkota": "Kampar",
+    "total_desa": 250
+  },
+  {
+    "id": "14_10",
+    "nama_kabkota": "Kepulauan Meranti",
+    "total_desa": 101
+  },
+  {
+    "id": "13_07",
+    "nama_kabkota": "Lima Puluh Kota",
+    "total_desa": 79
+  },
+  {
+    "id": "13_06",
+    "nama_kabkota": "Agam",
+    "total_desa": 82
+  },
+  {
+    "id": "13_72",
+    "nama_kabkota": "Kota Solok",
+    "total_desa": 13
+  },
+  {
+    "id": "13_75",
+    "nama_kabkota": "Kota Bukittinggi",
+    "total_desa": 24
+  },
+  {
+    "id": "13_73",
+    "nama_kabkota": "Kota Sawahlunto",
+    "total_desa": 37
+  },
+  {
+    "id": "14_72",
+    "nama_kabkota": "Kota Dumai",
+    "total_desa": 33
+  },
+  {
+    "id": "13_74",
+    "nama_kabkota": "Kota Padang Panjang",
+    "total_desa": 16
+  },
+  {
+    "id": "13_76",
+    "nama_kabkota": "Kota Payakumbuh",
+    "total_desa": 47
+  },
+  {
+    "id": "14_08",
+    "nama_kabkota": "Siak",
+    "total_desa": 131
+  },
+  {
+    "id": "12_14",
+    "nama_kabkota": "Nias Selatan",
+    "total_desa": 461
+  },
+  {
+    "id": "12_78",
+    "nama_kabkota": "Kota Gunungsitoli",
+    "total_desa": 101
+  },
+  {
+    "id": "12_04",
+    "nama_kabkota": "Nias",
+    "total_desa": 170
+  },
+  {
+    "id": "12_25",
+    "nama_kabkota": "Nias Barat",
+    "total_desa": 105
+  },
+  {
+    "id": "12_24",
+    "nama_kabkota": "Nias Utara",
+    "total_desa": 113
+  },
+  {
+    "id": "12_20",
+    "nama_kabkota": "Padang Lawas Utara",
+    "total_desa": 388
+  },
+  {
+    "id": "12_01",
+    "nama_kabkota": "Tapanuli Tengah",
+    "total_desa": 215
+  },
+  {
+    "id": "12_21",
+    "nama_kabkota": "Padang Lawas",
+    "total_desa": 304
+  },
+  {
+    "id": "12_13",
+    "nama_kabkota": "Mandailing Natal",
+    "total_desa": 404
+  },
+  {
+    "id": "12_03",
+    "nama_kabkota": "Tapanuli Selatan",
+    "total_desa": 248
+  },
+  {
+    "id": "12_73",
+    "nama_kabkota": "Kota Sibolga",
+    "total_desa": 17
+  },
+  {
+    "id": "12_02",
+    "nama_kabkota": "Tapanuli Utara",
+    "total_desa": 252
+  },
+  {
+    "id": "12_22",
+    "nama_kabkota": "Labuhanbatu Selatan",
+    "total_desa": 54
+  },
+  {
+    "id": "12_77",
+    "nama_kabkota": "Kota Padang Sidempuan",
+    "total_desa": 79
+  },
+  {
+    "id": "12_10",
+    "nama_kabkota": "Labuhanbatu",
+    "total_desa": 98
+  },
+  {
+    "id": "12_--",
+    "nama_kabkota": null,
+    "total_desa": 5
+  },
+  {
+    "id": "13_--",
+    "nama_kabkota": null,
+    "total_desa": 3
+  },
+  {
+    "id": "61_12",
+    "nama_kabkota": "Kubu Raya",
+    "total_desa": 117
+  },
+  {
+    "id": "61_01",
+    "nama_kabkota": "Sambas",
+    "total_desa": 193
+  },
+  {
+    "id": "64_09",
+    "nama_kabkota": "Penajam Paser Utara",
+    "total_desa": 54
+  },
+  {
+    "id": "61_07",
+    "nama_kabkota": "Bengkayang",
+    "total_desa": 124
+  },
+  {
+    "id": "61_72",
+    "nama_kabkota": "Kota Singkawang",
+    "total_desa": 26
+  },
+  {
+    "id": "61_09",
+    "nama_kabkota": "Sekadau",
+    "total_desa": 87
+  },
+  {
+    "id": "61_06",
+    "nama_kabkota": "Kapuas Hulu",
+    "total_desa": 282
+  },
+  {
+    "id": "61_05",
+    "nama_kabkota": "Sintang",
+    "total_desa": 406
+  },
+  {
+    "id": "61_71",
+    "nama_kabkota": "Kota Pontianak",
+    "total_desa": 29
+  },
+  {
+    "id": "62_13",
+    "nama_kabkota": "Barito Timur",
+    "total_desa": 103
+  },
+  {
+    "id": "61_08",
+    "nama_kabkota": "Landak",
+    "total_desa": 156
+  },
+  {
+    "id": "64_03",
+    "nama_kabkota": "Berau",
+    "total_desa": 110
+  },
+  {
+    "id": "64_72",
+    "nama_kabkota": "Kota Samarinda",
+    "total_desa": 59
+  },
+  {
+    "id": "64_02",
+    "nama_kabkota": "Kutai Kartanegara",
+    "total_desa": 237
+  },
+  {
+    "id": "61_10",
+    "nama_kabkota": "Melawi",
+    "total_desa": 169
+  },
+  {
+    "id": "64_08",
+    "nama_kabkota": "Kutai Timur",
+    "total_desa": 141
+  },
+  {
+    "id": "62_05",
+    "nama_kabkota": "Barito Utara",
+    "total_desa": 103
+  },
+  {
+    "id": "64_07",
+    "nama_kabkota": "Kutai Barat",
+    "total_desa": 194
+  },
+  {
+    "id": "61_11",
+    "nama_kabkota": "Kayong Utara",
+    "total_desa": 43
+  },
+  {
+    "id": "63_09",
+    "nama_kabkota": "Tabalong",
+    "total_desa": 131
+  },
+  {
+    "id": "64_11",
+    "nama_kabkota": "Mahakam Ulu",
+    "total_desa": 50
+  },
+  {
+    "id": "64_01",
+    "nama_kabkota": "Paser",
+    "total_desa": 144
+  },
+  {
+    "id": "61_03",
+    "nama_kabkota": "Sanggau",
+    "total_desa": 169
+  },
+  {
+    "id": "61_02",
+    "nama_kabkota": "Mempawah",
+    "total_desa": 68
+  },
+  {
+    "id": "62_09",
+    "nama_kabkota": "Lamandau",
+    "total_desa": 88
+  },
+  {
+    "id": "64_71",
+    "nama_kabkota": "Kota Balikpapan",
+    "total_desa": 34
+  },
+  {
+    "id": "62_10",
+    "nama_kabkota": "Gunung Mas",
+    "total_desa": 127
+  },
+  {
+    "id": "62_12",
+    "nama_kabkota": "Murung Raya",
+    "total_desa": 125
+  },
+  {
+    "id": "65_02",
+    "nama_kabkota": "Malinau",
+    "total_desa": 109
+  },
+  {
+    "id": "62_71",
+    "nama_kabkota": "Kota Palangkaraya",
+    "total_desa": 30
+  },
+  {
+    "id": "19_01",
+    "nama_kabkota": "Bangka",
+    "total_desa": 81
+  },
+  {
+    "id": "19_05",
+    "nama_kabkota": "Bangka Barat",
+    "total_desa": 64
+  },
+  {
+    "id": "21_03",
+    "nama_kabkota": "Natuna",
+    "total_desa": 80
+  },
+  {
+    "id": "19_71",
+    "nama_kabkota": "Kota Pangkal Pinang",
+    "total_desa": 42
+  },
+  {
+    "id": "64_74",
+    "nama_kabkota": "Kota Bontang",
+    "total_desa": 15
+  },
+  {
+    "id": "64_--",
+    "nama_kabkota": null,
+    "total_desa": 1
+  },
+  {
+    "id": "12_06",
+    "nama_kabkota": "Karo",
+    "total_desa": 269
+  },
+  {
+    "id": "12_08",
+    "nama_kabkota": "Simalungun",
+    "total_desa": 413
+  },
+  {
+    "id": "12_72",
+    "nama_kabkota": "Kota Pematangsiantar",
+    "total_desa": 53
+  },
+  {
+    "id": "12_18",
+    "nama_kabkota": "Serdang Bedagai",
+    "total_desa": 244
+  },
+  {
+    "id": "12_07",
+    "nama_kabkota": "Deli Serdang",
+    "total_desa": 394
+  },
+  {
+    "id": "12_12",
+    "nama_kabkota": "Toba",
+    "total_desa": 244
+  },
+  {
+    "id": "12_16",
+    "nama_kabkota": "Humbang Hasundutan",
+    "total_desa": 154
+  },
+  {
+    "id": "12_17",
+    "nama_kabkota": "Samosir",
+    "total_desa": 134
+  },
+  {
+    "id": "12_05",
+    "nama_kabkota": "Langkat",
+    "total_desa": 277
+  },
+  {
+    "id": "12_71",
+    "nama_kabkota": "Kota Medan",
+    "total_desa": 151
+  },
+  {
+    "id": "12_75",
+    "nama_kabkota": "Kota Binjai",
+    "total_desa": 37
+  },
+  {
+    "id": "12_15",
+    "nama_kabkota": "Pakpak Bharat",
+    "total_desa": 52
+  },
+  {
+    "id": "12_09",
+    "nama_kabkota": "Asahan",
+    "total_desa": 204
+  },
+  {
+    "id": "12_11",
+    "nama_kabkota": "Dairi",
+    "total_desa": 169
+  },
+  {
+    "id": "12_76",
+    "nama_kabkota": "Kota Tebing Tinggi",
+    "total_desa": 35
+  },
+  {
+    "id": "12_23",
+    "nama_kabkota": "Labuhanbatu Utara",
+    "total_desa": 90
+  },
+  {
+    "id": "12_74",
+    "nama_kabkota": "Kota Tanjung Balai",
+    "total_desa": 31
+  },
+  {
+    "id": "72_10",
+    "nama_kabkota": "Sigi",
+    "total_desa": 176
+  },
+  {
+    "id": "72_12",
+    "nama_kabkota": "Morowali Utara",
+    "total_desa": 125
+  },
+  {
+    "id": "72_09",
+    "nama_kabkota": "Tojo Una Una",
+    "total_desa": 146
+  },
+  {
+    "id": "72_08",
+    "nama_kabkota": "Parigi Moutong",
+    "total_desa": 286
+  },
+  {
+    "id": "72_04",
+    "nama_kabkota": "Toli Toli",
+    "total_desa": 109
+  },
+  {
+    "id": "72_01",
+    "nama_kabkota": "Banggai",
+    "total_desa": 337
+  },
+  {
+    "id": "72_11",
+    "nama_kabkota": "Banggai Laut",
+    "total_desa": 67
+  },
+  {
+    "id": "72_02",
+    "nama_kabkota": "Poso",
+    "total_desa": 170
+  },
+  {
+    "id": "72_03",
+    "nama_kabkota": "Donggala",
+    "total_desa": 167
+  },
+  {
+    "id": "72_07",
+    "nama_kabkota": "Banggai Kepulauan",
+    "total_desa": 144
+  },
+  {
+    "id": "72_05",
+    "nama_kabkota": "Buol",
+    "total_desa": 115
+  },
+  {
+    "id": "72_71",
+    "nama_kabkota": "Kota Palu",
+    "total_desa": 46
+  },
+  {
+    "id": "71_01",
+    "nama_kabkota": "Bolaang Mongondow",
+    "total_desa": 202
+  },
+  {
+    "id": "71_11",
+    "nama_kabkota": "Bolaang Mongondow Selatan",
+    "total_desa": 81
+  },
+  {
+    "id": "71_03",
+    "nama_kabkota": "Kepulauan Sangihe",
+    "total_desa": 167
+  },
+  {
+    "id": "71_06",
+    "nama_kabkota": "Minahasa Utara",
+    "total_desa": 131
+  },
+  {
+    "id": "71_04",
+    "nama_kabkota": "Kepulauan Talaud",
+    "total_desa": 153
+  },
+  {
+    "id": "71_09",
+    "nama_kabkota": "Kepulauan Siau Tagulandang Biaro",
+    "total_desa": 93
+  },
+  {
+    "id": "71_71",
+    "nama_kabkota": "Kota Manado",
+    "total_desa": 87
+  },
+  {
+    "id": "71_02",
+    "nama_kabkota": "Minahasa",
+    "total_desa": 270
+  },
+  {
+    "id": "71_08",
+    "nama_kabkota": "Bolaang Mongondow Utara",
+    "total_desa": 108
+  },
+  {
+    "id": "71_07",
+    "nama_kabkota": "Minahasa Tenggara",
+    "total_desa": 144
+  },
+  {
+    "id": "71_10",
+    "nama_kabkota": "Bolaang Mongondow Timur",
+    "total_desa": 81
+  },
+  {
+    "id": "71_05",
+    "nama_kabkota": "Minahasa Selatan",
+    "total_desa": 177
+  },
+  {
+    "id": "21_05",
+    "nama_kabkota": "Kepulauan Anambas",
+    "total_desa": 54
+  },
+  {
+    "id": "11_18",
+    "nama_kabkota": "Pidie Jaya",
+    "total_desa": 222
+  },
+  {
+    "id": "11_09",
+    "nama_kabkota": "Simeulue",
+    "total_desa": 138
+  },
+  {
+    "id": "11_11",
+    "nama_kabkota": "Bireuen",
+    "total_desa": 609
+  },
+  {
+    "id": "11_03",
+    "nama_kabkota": "Aceh Timur",
+    "total_desa": 513
+  },
+  {
+    "id": "11_08",
+    "nama_kabkota": "Aceh Utara",
+    "total_desa": 852
+  },
+  {
+    "id": "11_07",
+    "nama_kabkota": "Pidie",
+    "total_desa": 730
+  },
+  {
+    "id": "11_12",
+    "nama_kabkota": "Aceh Barat Daya",
+    "total_desa": 152
+  },
+  {
+    "id": "11_13",
+    "nama_kabkota": "Gayo Lues",
+    "total_desa": 136
+  },
+  {
+    "id": "11_01",
+    "nama_kabkota": "Aceh Selatan",
+    "total_desa": 260
+  },
+  {
+    "id": "11_16",
+    "nama_kabkota": "Aceh Tamiang",
+    "total_desa": 213
+  },
+  {
+    "id": "11_06",
+    "nama_kabkota": "Aceh Besar",
+    "total_desa": 604
+  },
+  {
+    "id": "11_02",
+    "nama_kabkota": "Aceh Tenggara",
+    "total_desa": 385
+  },
+  {
+    "id": "11_17",
+    "nama_kabkota": "Bener Meriah",
+    "total_desa": 232
+  },
+  {
+    "id": "11_14",
+    "nama_kabkota": "Aceh Jaya",
+    "total_desa": 172
+  },
+  {
+    "id": "11_73",
+    "nama_kabkota": "Kota Lhokseumawe",
+    "total_desa": 68
+  },
+  {
+    "id": "11_05",
+    "nama_kabkota": "Aceh Barat",
+    "total_desa": 322
+  },
+  {
+    "id": "11_15",
+    "nama_kabkota": "Nagan Raya",
+    "total_desa": 222
+  },
+  {
+    "id": "11_74",
+    "nama_kabkota": "Kota Langsa",
+    "total_desa": 66
+  },
+  {
+    "id": "11_71",
+    "nama_kabkota": "Kota Banda Aceh",
+    "total_desa": 90
+  },
+  {
+    "id": "11_10",
+    "nama_kabkota": "Aceh Singkil",
+    "total_desa": 115
+  },
+  {
+    "id": "11_72",
+    "nama_kabkota": "Kota Sabang",
+    "total_desa": 18
+  },
+  {
+    "id": "11_04",
+    "nama_kabkota": "Aceh Tengah",
+    "total_desa": 295
+  },
+  {
+    "id": "11_75",
+    "nama_kabkota": "Kota Subulussalam",
+    "total_desa": 82
+  },
+  {
+    "id": "65_03",
+    "nama_kabkota": "Nunukan",
+    "total_desa": 240
+  },
+  {
+    "id": "65_01",
+    "nama_kabkota": "Bulungan",
+    "total_desa": 81
+  },
+  {
+    "id": "65_04",
+    "nama_kabkota": "Tana Tidung",
+    "total_desa": 32
+  },
+  {
+    "id": "65_71",
+    "nama_kabkota": "Kota Tarakan",
+    "total_desa": 20
+  },
+  {
+    "id": "71_73",
+    "nama_kabkota": "Kota Tomohon",
+    "total_desa": 44
+  },
+  {
+    "id": "71_74",
+    "nama_kabkota": "Kota Kotamobagu",
+    "total_desa": 33
+  },
+  {
+    "id": "71_72",
+    "nama_kabkota": "Kota Bitung",
+    "total_desa": 69
+  },
+  {
+    "id": "82_01",
+    "nama_kabkota": "Halmahera Barat",
+    "total_desa": 171
+  },
+  {
+    "id": "82_07",
+    "nama_kabkota": "Pulau Morotai",
+    "total_desa": 88
+  },
+  {
+    "id": "82_08",
+    "nama_kabkota": "Pulau Taliabu",
+    "total_desa": 71
+  },
+  {
+    "id": "82_04",
+    "nama_kabkota": "Halmahera Selatan",
+    "total_desa": 249
+  },
+  {
+    "id": "82_02",
+    "nama_kabkota": "Halmahera Tengah",
+    "total_desa": 61
+  },
+  {
+    "id": "82_06",
+    "nama_kabkota": "Halmahera Timur",
+    "total_desa": 102
+  },
+  {
+    "id": "82_72",
+    "nama_kabkota": "Kota Tidore Kepulauan",
+    "total_desa": 89
+  },
+  {
+    "id": "82_03",
+    "nama_kabkota": "Halmahera Utara",
+    "total_desa": 196
+  },
+  {
+    "id": "82_05",
+    "nama_kabkota": "Kepulauan Sula",
+    "total_desa": 78
+  },
+  {
+    "id": "71_05_71_10",
+    "nama_kabkota": "Minahasa Selatan/Bolaang Mongondwo Timur",
+    "total_desa": 1
+  },
+  {
+    "id": "92_05",
+    "nama_kabkota": "Raja Ampat",
+    "total_desa": 121
+  },
+  {
+    "id": "82_71",
+    "nama_kabkota": "Kota Ternate",
+    "total_desa": 77
+  },
+  {
+    "id": "91_10",
+    "nama_kabkota": "Sarmi",
+    "total_desa": 93
+  },
+  {
+    "id": "36_71",
+    "nama_kabkota": "Kota Tangerang",
+    "total_desa": 104
+  },
+  {
+    "id": "12_19",
+    "nama_kabkota": "Batu Bara",
+    "total_desa": 151
+  },
+  {
+    "id": "82_--",
+    "nama_kabkota": null,
+    "total_desa": 2
+  },
+  {
+    "id": "92_11",
+    "nama_kabkota": "Manokwari Selatan",
+    "total_desa": 57
+  },
+  {
+    "id": "92_02",
+    "nama_kabkota": "Manokwari",
+    "total_desa": 173
+  },
+  {
+    "id": "91_06",
+    "nama_kabkota": "Biak Numfor",
+    "total_desa": 268
+  },
+  {
+    "id": "91_05",
+    "nama_kabkota": "Kepulauan Yapen",
+    "total_desa": 165
+  },
+  {
+    "id": "92_10",
+    "nama_kabkota": "Maybrat",
+    "total_desa": 260
+  },
+  {
+    "id": "92_04",
+    "nama_kabkota": "Sorong Selatan",
+    "total_desa": 122
+  },
+  {
+    "id": "92_12",
+    "nama_kabkota": "Pegunungan Arfak",
+    "total_desa": 166
+  },
+  {
+    "id": "92_09",
+    "nama_kabkota": "Tambrauw",
+    "total_desa": 216
+  },
+  {
+    "id": "92_01",
+    "nama_kabkota": "Sorong",
+    "total_desa": 253
+  },
+  {
+    "id": "91_19",
+    "nama_kabkota": "Supiori",
+    "total_desa": 38
+  },
+  {
+    "id": "92_71",
+    "nama_kabkota": "Kota Sorong",
+    "total_desa": 41
+  },
+  {
+    "id": "75_03",
+    "nama_kabkota": "Bone Bolango",
+    "total_desa": 165
+  },
+  {
+    "id": "75_05",
+    "nama_kabkota": "Gorontalo Utara",
+    "total_desa": 123
+  },
+  {
+    "id": "75_01",
+    "nama_kabkota": "Gorontalo",
+    "total_desa": 205
+  },
+  {
+    "id": "75_02",
+    "nama_kabkota": "Boalemo",
+    "total_desa": 88
+  },
+  {
+    "id": "75_04",
+    "nama_kabkota": "Pahuwato",
+    "total_desa": 113
+  },
+  {
+    "id": "75_71",
+    "nama_kabkota": "Kota Gorontalo",
+    "total_desa": 50
+  },
+  {
+    "id": "76_01",
+    "nama_kabkota": "Pasangkayu",
+    "total_desa": 63
+  },
+  {
+    "id": "76_06",
+    "nama_kabkota": "Mamuju Tengah",
+    "total_desa": 54
+  }
+]

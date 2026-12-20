@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Penempatan Formasi CASN 2026</title>
+<style>/*LEAFLET_CSS*/</style>
+<script>/*LEAFLET_JS*/</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.4 system-ui, -apple-system, sans-serif; color: #1f2937; display: grid; grid-template-columns: 380px 1fr; height: 100vh; }
+  aside { overflow: auto; border-right: 1px solid #e5e7eb; padding: 14px; background: #fafafa; }
+  h1 { font-size: 17px; margin: 0 0 4px; }
+  .sub { color: #6b7280; font-size: 12px; margin-bottom: 8px; }
+  label { display: block; font-size: 12px; font-weight: 600; margin: 8px 0 3px; color: #374151; }
+  select, input[type=search] { width: 100%; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; background: #fff; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .chk { font-weight: 400; display: flex; gap: 6px; align-items: center; margin-top: 6px; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+  .stat { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px; }
+  .stat b { display: block; font-size: 19px; }
+  .stat span { font-size: 11px; color: #6b7280; }
+  button { padding: 5px 10px; border: 1px solid #d1d5db; background: #fff; border-radius: 6px; cursor: pointer; font: inherit; }
+  #list h2 { font-size: 14px; margin: 14px 0 6px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .item { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px; margin-bottom: 6px; font-size: 12px; cursor: pointer; width: 100%; text-align: left; display: block; }
+  .item:hover, .item:focus-visible { border-color: #3b82f6; outline: none; box-shadow: 0 0 0 2px #bfdbfe; }
+  .item .t { font-weight: 600; font-size: 13px; }
+  .m { color: #6b7280; }
+  .tag { display: inline-block; padding: 0 6px; border-radius: 10px; font-size: 11px; background: #eef2ff; color: #3730a3; margin: 2px 3px 0 0; }
+  .tag.g { background: #dcfce7; color: #166534; }
+  .tag.w { background: #fef3c7; color: #92400e; }
+  .tag.r { background: #fee2e2; color: #991b1b; }
+  #map { height: 100vh; }
+  .legend { background: #fff; padding: 8px 10px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.2); font-size: 12px; line-height: 18px; }
+  .legend i { width: 16px; height: 12px; display: inline-block; margin-right: 6px; vertical-align: middle; }
+  .note { font-size: 11px; color: #6b7280; margin-top: 8px; }
+  dialog { width: min(760px, 94vw); max-height: 90vh; border: 0; border-radius: 12px; padding: 0; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+  dialog::backdrop { background: rgba(0,0,0,.4); }
+  .dh { position: sticky; top: 0; background: #fff; padding: 14px 18px 10px; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; gap: 10px; }
+  .dh h3 { margin: 0; font-size: 17px; }
+  .db { padding: 12px 18px 18px; font-size: 13px; }
+  .db table { border-collapse: collapse; width: 100%; margin-bottom: 10px; }
+  .db th { text-align: left; color: #6b7280; font-weight: 500; width: 170px; padding: 4px 8px 4px 0; vertical-align: top; }
+  .db td { padding: 4px 0; }
+  .db h4 { margin: 14px 0 6px; font-size: 13px; }
+  .db ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 24px; }
+  .db .pre { white-space: pre-wrap; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; }
+  @media (max-width: 760px) { body { grid-template-columns: 1fr; grid-template-rows: 50vh 50vh; } #map { height: 50vh; } aside { order: 2; } .db ol { columns: 1; } }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Peta Penempatan Formasi CASN 2026</h1>
+  <div class="sub">Seluruh formasi SSCASN 2026. Warna = total kebutuhan per provinsi, titik = per kabupaten/kota. Formasi pusat ditaruh di Jakarta Pusat.</div>
+
+  <div class="row2">
+    <div><label for="fPg">Jenis pengadaan</label><select id="fPg"><option value="">Semua</option></select></div>
+    <div><label for="fJf">Jenis formasi</label><select id="fJf"><option value="">Semua</option></select></div>
+  </div>
+  <label for="fIns">Instansi</label>
+  <select id="fIns"><option value="">Semua instansi</option></select>
+  <div class="row2">
+    <div><label for="fJen">Jenjang pendidikan</label><select id="fJen"><option value="">Semua</option></select></div>
+    <div><label for="fGaji">Penghasilan min ≥</label>
+      <select id="fGaji"><option value="0">Berapa saja</option><option value="5000000">Rp5 jt</option><option value="7000000">Rp7 jt</option><option value="9000000">Rp9 jt</option><option value="12000000">Rp12 jt</option></select></div>
+  </div>
+  <label for="fPend">Kualifikasi pendidikan (prodi)</label>
+  <input id="fPend" type="search" placeholder="mis. teknik informatika, s-2 ilmu komputer">
+  <label for="fQ">Cari jabatan / unit / lokasi</label>
+  <input id="fQ" type="search" placeholder="mis. pranata komputer, Brebes">
+  <div class="row2">
+    <div><label for="fProv">Provinsi</label><select id="fProv"><option value="">Semua provinsi</option></select></div>
+    <div><label for="fKab">Kab/kota</label><select id="fKab"><option value="">Semua kab/kota</option></select></div>
+  </div>
+  <div class="row2">
+    <div><label for="fSt">Tingkat lokasi</label>
+      <select id="fSt"><option value="">Semua</option><option value="daerah">Kab/kota</option><option value="provinsi">Ibu kota provinsi</option><option value="pusat">Pusat (Jakarta)</option><option value="tak_spesifik">Tak spesifik</option></select></div>
+    <div><label for="fTit">Indikasi titipan</label><select id="fTit"><option value="">Semua</option></select></div>
+  </div>
+  <label class="chk"><input type="checkbox" id="fCok"> Hanya yang cocok ijazah saya (D-IV/S-2 Informatika)</label>
+
+  <div class="stats">
+    <div class="stat"><b id="sFor">0</b><span>formasi (baris)</span></div>
+    <div class="stat"><b id="sKeb">0</b><span>total kebutuhan</span></div>
+    <div class="stat"><b id="sLok">0</b><span>provinsi · kab/kota</span></div>
+    <div class="stat"><b id="sIns">0</b><span>instansi</span></div>
+  </div>
+  <button id="reset">Reset filter</button>
+
+  <div id="list"></div>
+  <div class="note">Kab/kota ditebak dari teks lokasi formasi (mis. "KAB. X", nama kota, kampus, POLDA, taman nasional). Kantor tingkat provinsi ditaruh di ibu kota provinsi. Lokasi tanpa nama daerah dianggap pusat; pusat ditaruh di Jakarta Pusat. Yang hanya menyebut wilayah/regional (mis. Kanwil, "Wilayah Maluku Papua") ditandai "tak spesifik": tampil di daftar, tidak digambar di peta. Titik kab/kota = rata-rata centroid desa.</div>
+</aside>
+<div id="map"></div>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dh"><div><h3 id="dTitle"></h3><div class="m" id="dSub"></div></div><button id="dClose" aria-label="Tutup">✕</button></div>
+  <div class="db" id="dBody"></div>
+</dialog>
+
+<script>
+const GEO = /*GEO*/null;
+const DATA = /*DATA*/null;
+const C = DATA.cols, DICT = DATA.dict, KAB = DATA.kab, N = C.k.length;
+const v = (col, i) => DICT[col][C[col][i]];
+const kabId = i => DICT.kab[C.kab[i]];
+const $ = id => document.getElementById(id);
+const rp = n => 'Rp' + (n / 1e6).toFixed(1).replace('.', ',') + ' jt';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ST = { daerah: 'kab/kota', provinsi: 'ibu kota provinsi', pusat: 'pusat → Jakarta', tak_spesifik: 'tak spesifik (tidak dipetakan)' };
+
+// ---------- opsi filter dari seluruh formasi ----------
+function opts(el, values, counts) {
+  values.forEach(x => el.add(new Option(counts ? `${x} (${counts[x].toLocaleString('id')})` : x, x)));
+}
+function countCol(col) { const c = {}; for (let i = 0; i < N; i++) { const s = v(col, i); c[s] = (c[s] || 0) + 1; } return c; }
+for (const [id, col] of [['fPg', 'pg'], ['fJf', 'jf'], ['fIns', 'ins']]) { const c = countCol(col); opts($(id), Object.keys(c).sort(), c); }
+const jenC = {};
+for (let i = 0; i < N; i++) v('jen', i).split(' | ').forEach(j => jenC[j] = (jenC[j] || 0) + 1);
+opts($('fJen'), Object.keys(jenC).sort(), jenC);
+const titC = countCol('tit'); delete titC['']; opts($('fTit'), Object.keys(titC).sort(), titC);
+const PROVS = [...new Set(Object.values(KAB).map(k => k.prov))].sort();
+opts($('fProv'), PROVS);
+function fillKab() {
+  const p = $('fProv').value, cur = $('fKab').value;
+  $('fKab').length = 1;
+  Object.entries(KAB).filter(([, k]) => !p || k.prov === p).sort((a, b) => a[1].nama.localeCompare(b[1].nama))
+    .forEach(([id, k]) => $('fKab').add(new Option(p ? k.nama : `${k.nama} — ${k.prov}`, id)));
+  $('fKab').value = KAB[cur] && (!p || KAB[cur].prov === p) ? cur : '';
+}
+fillKab();
+
+// ---------- peta ----------
+const map = L.map('map', { zoomSnap: 0.25, preferCanvas: true }).setView([-2.5, 118], 5);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap', maxZoom: 14, opacity: .55 }).addTo(map);
+const COLORS = ['#f3f4f6', '#dbeafe', '#93c5fd', '#3b82f6', '#1d4ed8', '#1e3a8a'];
+let BREAKS = [1, 2, 3, 4, 5];
+const color = x => !x ? COLORS[0] : COLORS[BREAKS.filter(b => x >= b).length];
+const provLayer = L.geoJSON(GEO, {
+  onEachFeature: (f, l) => l.on({
+    mouseover: e => e.target.setStyle({ weight: 2, color: '#111' }),
+    mouseout: () => styleProv(),
+    click: () => { $('fProv').value = f.properties.PROVINSI; $('fKab').value = ''; fillKab(); render(true); }
+  })
+}).addTo(map);
+const kabLayer = L.layerGroup().addTo(map);
+const legend = L.control({ position: 'bottomright' });
+legend.onAdd = () => L.DomUtil.create('div', 'legend');
+legend.addTo(map);
+
+let aggP = {}, aggK = {};
+function styleProv() {
+  const sel = $('fProv').value;
+  provLayer.setStyle(f => ({ weight: f.properties.PROVINSI === sel ? 3 : 1, color: f.properties.PROVINSI === sel ? '#111' : '#fff',
+    fillOpacity: .8, fillColor: color(aggP[f.properties.PROVINSI]?.k) }));
+}
+
+// ---------- filter ----------
+function matchSet(col, q) { // indeks kamus yang memuat q, dihitung sekali per ketikan
+  if (!q) return null;
+  return new Set(DICT[col].map((s, i) => s.toLowerCase().includes(q) ? i : -1).filter(i => i >= 0));
+}
+function filtered(withLoc) {
+  const f = { pg: $('fPg').value, jf: $('fJf').value, ins: $('fIns').value, jen: $('fJen').value, tit: $('fTit').value,
+    st: $('fSt').value, gaji: +$('fGaji').value, cok: $('fCok').checked, prov: $('fProv').value, kab: $('fKab').value };
+  const q = $('fQ').value.trim().toLowerCase(), pq = $('fPend').value.trim().toLowerCase();
+  const sJab = matchSet('jab', q), sLok = matchSet('lok', q), sKab = q ? new Set(DICT.kab.map((k, i) => KAB[k].nama.toLowerCase().includes(q) ? i : -1)) : null;
+  const sPend = matchSet('pend', pq);
+  const out = [];
+  for (let i = 0; i < N; i++) {
+    if (f.pg && v('pg', i) !== f.pg || f.jf && v('jf', i) !== f.jf || f.ins && v('ins', i) !== f.ins) continue;
+    if (f.jen && !v('jen', i).split(' | ').includes(f.jen)) continue;
+    if (f.tit && v('tit', i) !== f.tit || f.st && v('st', i) !== f.st || f.cok && !C.cok[i] || C.g1[i] < f.gaji) continue;
+    if (sJab && !sJab.has(C.jab[i]) && !sLok.has(C.lok[i]) && !sKab.has(C.kab[i])) continue;
+    if (sPend && !sPend.has(C.pend[i])) continue;
+    if (withLoc && (f.prov || f.kab) && v('st', i) === 'tak_spesifik') continue;
+    if (withLoc && (f.kab && kabId(i) !== f.kab || f.prov && KAB[kabId(i)].prov !== f.prov)) continue;
+    out.push(i);
+  }
+  return out;
+}
+
+let shownMax = 200, current = [];
+function render(zoom) {
+  const all = filtered(false);  // untuk peta: tanpa filter lokasi, supaya provinsi lain tetap terlihat
+  aggP = {}; aggK = {};
+  let tak = 0;
+  for (const i of all) {
+    if (v('st', i) === 'tak_spesifik') { tak += C.k[i]; continue; }  // lintas wilayah: tidak punya satu titik
+    const id = kabId(i), p = KAB[id].prov;
+    (aggP[p] ||= { k: 0, n: 0 }); aggP[p].k += C.k[i]; aggP[p].n++;
+    (aggK[id] ||= { k: 0, n: 0 }); aggK[id].k += C.k[i]; aggK[id].n++;
+  }
+  // kelas warna kuantil supaya tetap terbaca saat filter berubah
+  const vals = Object.values(aggP).map(a => a.k).sort((a, b) => a - b);
+  BREAKS = vals.length ? [1, ...[.2, .4, .6, .8].map(q => vals[Math.floor(q * (vals.length - 1))] || 1)] : [1, 2, 3, 4, 5];
+  for (let j = 1; j < 5; j++) BREAKS[j] = Math.max(BREAKS[j], BREAKS[j - 1] + 1);
+  styleProv();
+  provLayer.eachLayer(l => { const p = l.feature.properties.PROVINSI, a = aggP[p];
+    l.bindTooltip(`<b>${esc(p)}</b><br>${a ? `${a.n.toLocaleString('id')} formasi · ${a.k.toLocaleString('id')} kebutuhan` : 'tidak ada formasi'}`, { sticky: true }); });
+  const lab = ['0', ...BREAKS.map((b, j) => j < 4 ? `${b}–${BREAKS[j + 1] - 1}` : `${b}+`)];
+  document.querySelector('.legend').innerHTML = '<b>Kebutuhan / provinsi</b><br>' + COLORS.map((c, j) => `<i style="background:${c}"></i>${lab[j]}`).join('<br>')
+    + (tak ? `<br><span class="m">${tak.toLocaleString('id')} kebutuhan tak spesifik<br>(lintas wilayah) tidak dipetakan</span>` : '') + '<br><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:#f97316;border:1px solid #fff;margin:4px 6px 0 2px;vertical-align:middle"></span>kab/kota';
+
+  kabLayer.clearLayers();
+  const maxK = Math.max(1, ...Object.values(aggK).map(a => a.k)), selK = $('fKab').value;
+  Object.entries(aggK).sort((a, b) => b[1].k - a[1].k).forEach(([id, a]) => {
+    const k = KAB[id];
+    L.circleMarker([k.lat, k.lng], { radius: 3 + 17 * Math.sqrt(a.k / maxK), weight: id === selK ? 3 : 1, color: id === selK ? '#111' : '#fff',
+      fillColor: '#f97316', fillOpacity: .8 })
+      .bindTooltip(`<b>${esc(k.nama)}</b> (${esc(k.prov)})<br>${a.n.toLocaleString('id')} formasi · ${a.k.toLocaleString('id')} kebutuhan`)
+      .on('click', e => { L.DomEvent.stopPropagation(e); $('fProv').value = k.prov; fillKab(); $('fKab').value = id; render(); })
+      .addTo(kabLayer);
+  });
+  if (zoom) {
+    const p = $('fProv').value;
+    if (p) provLayer.eachLayer(l => l.feature.properties.PROVINSI === p && map.fitBounds(l.getBounds(), { padding: [20, 20] }));
+    else map.setView([-2.5, 118], 5);
+  }
+
+  current = filtered(true).sort((a, b) => C.k[b] - C.k[a]);
+  shownMax = 200;
+  $('sFor').textContent = current.length.toLocaleString('id');
+  $('sKeb').textContent = current.reduce((s, i) => s + C.k[i], 0).toLocaleString('id');
+  $('sLok').textContent = `${new Set(current.map(i => KAB[kabId(i)].prov)).size} · ${new Set(current.map(kabId)).size}`;
+  $('sIns').textContent = new Set(current.map(i => C.ins[i])).size;
+  renderList();
+}
+
+function card(i) {
+  const k = KAB[kabId(i)], st = v('st', i), t = v('tit', i);
+  return `<button class="item" data-i="${i}">
+    <div class="t">${esc(v('jab', i))} <span class="tag">${C.k[i]} org</span></div>
+    <div class="m">${esc(v('ins', i))}</div>
+    <div>📍 ${st === 'tak_spesifik' ? 'Lintas wilayah' : `${esc(k.nama)}, ${esc(k.prov)}`}${st !== 'daerah' ? ` <span class="tag w">${ST[st]}</span>` : ''}</div>
+    <div><span class="tag g">🎓 ${C.np[i]} kualifikasi pendidikan</span><span class="tag">${esc(v('jen', i))}</span>
+    <span class="tag">${esc(v('pg', i))}</span><span class="tag">${esc(v('jf', i))}</span>
+    ${C.cok[i] ? '<span class="tag g">cocok ijazah</span>' : ''}${/TINGGI|SEDANG/.test(t) ? `<span class="tag r">titipan: ${esc(t)}</span>` : ''}
+    ${C.g1[i] ? `<span class="m">${rp(C.g1[i])}–${rp(C.g2[i])}</span>` : ''}</div></button>`;
+}
+function renderList() {
+  const p = $('fProv').value, kb = $('fKab').value;
+  const title = kb ? `${KAB[kb].nama}, ${KAB[kb].prov}` : p || 'Semua lokasi';
+  let h = `<h2><span>${esc(title)} (${current.length.toLocaleString('id')})</span>${p || kb ? '<button id="clr">× semua lokasi</button>' : ''}</h2>`;
+  if (!kb) {
+    const agg = {};
+    for (const i of current) { if (v('st', i) === 'tak_spesifik') continue; const id = kabId(i); (agg[id] ||= { k: 0, n: 0 }); agg[id].k += C.k[i]; agg[id].n++; }
+    const top = Object.entries(agg).sort((a, b) => b[1].k - a[1].k).slice(0, 8);
+    if (top.length) h += `<div class="m" style="margin-bottom:4px">Kab/kota teratas:</div>` + top.map(([id, a]) =>
+      `<button class="tag" data-k="${id}" style="border:0;cursor:pointer">${esc(KAB[id].nama)} · ${a.k.toLocaleString('id')}</button>`).join('') + '<div style="height:8px"></div>';
+  }
+  h += current.slice(0, shownMax).map(card).join('');
+  if (current.length > shownMax) h += `<button id="more" style="width:100%">Tampilkan lebih banyak (${(current.length - shownMax).toLocaleString('id')} lagi)</button>`;
+  $('list').innerHTML = h;
+  $('clr')?.addEventListener('click', () => { $('fProv').value = ''; fillKab(); render(true); });
+  $('more')?.addEventListener('click', () => { shownMax += 200; renderList(); });
+  document.querySelectorAll('[data-k]').forEach(el => el.addEventListener('click', () => { $('fProv').value = KAB[el.dataset.k].prov; fillKab(); $('fKab').value = el.dataset.k; render(); }));
+}
+$('list').addEventListener('click', e => { const b = e.target.closest('.item'); if (b) detail(+b.dataset.i); });
+
+// ---------- detail formasi ----------
+function detail(i) {
+  const k = KAB[kabId(i)], pend = v('pend', i).split(' | ').filter(x => x && x !== '-'), t = v('tit', i);
+  const rows = [
+    ['Instansi', v('ins', i)], ['Seleksi', v('ev', i)], ['Jenis pengadaan', v('pg', i)], ['Jenis formasi', v('jf', i)],
+    ['Kode jabatan', v('kd', i)], ['Jumlah kebutuhan', `${C.k[i]} orang`], ['Lokasi formasi', v('lok', i)],
+    ['Penempatan (peta)', v('st', i) === 'tak_spesifik' ? 'Lintas wilayah — tidak dipetakan' : `${k.nama}, ${k.prov} — ${ST[v('st', i)]}`], ['Jenjang pendidikan', v('jen', i)],
+    ['Batas usia', v('usia', i) + ' tahun'], ['Penghasilan', C.g1[i] ? `${rp(C.g1[i])} – ${rp(C.g2[i])}` : '-'],
+    ['Butuh STR', v('str', i) === '1' ? 'Ya' : 'Tidak'], ['Terbuka untuk disabilitas', v('dis', i) === '1' ? 'Ya' : 'Tidak'],
+    ...(C.cok[i] ? [['Cocok ijazah saya', 'Ya'], ['Indikasi titipan', t || '-']] : []),
+  ];
+  $('dTitle').textContent = v('jab', i);
+  $('dSub').textContent = `${v('ins', i)} · ${k.nama}`;
+  $('dBody').innerHTML = `<table>${rows.map(([a, b]) => `<tr><th>${a}</th><td>${esc(b)}</td></tr>`).join('')}</table>
+    <h4>Kualifikasi pendidikan (${C.np[i]})</h4>${pend.length ? `<ol>${pend.map(p => `<li>${esc(p)}</li>`).join('')}</ol>` : '<div class="m">Tidak dicantumkan</div>'}
+    <h4>Uraian tugas</h4><div class="pre">${esc(v('job', i)) || '-'}</div>
+    <h4>Persyaratan dokumen</h4><div class="pre">${esc(v('syr', i)) || '-'}</div>`;
+  $('dlg').showModal();
+  $('dlg').scrollTop = 0;
+}
+$('dClose').addEventListener('click', () => $('dlg').close());
+$('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').close(); });
+
+// ---------- event ----------
+['fPg', 'fJf', 'fIns', 'fJen', 'fGaji', 'fTit', 'fSt', 'fCok', 'fKab'].forEach(id => $(id).addEventListener('change', () => render()));
+$('fProv').addEventListener('change', () => { fillKab(); render(true); });
+let tm; ['fQ', 'fPend'].forEach(id => $(id).addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(render, 250); }));
+$('reset').addEventListener('click', () => {
+  ['fPg', 'fJf', 'fIns', 'fJen', 'fTit', 'fSt', 'fQ', 'fPend', 'fProv'].forEach(id => $(id).value = '');
+  $('fGaji').value = '0'; $('fCok').checked = false; fillKab(); render(true);
+});
+render();
+</script>
+</body>
+</html>
