@@ -6,7 +6,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 GIS = 'data/gis/'
 FORMASI = 'data/formasi_sscasn_2026.csv'
-IJAZAH = 'data/formasi_cpns_2026_sesuai_ijazah.csv'  # hasil analisis ijazah sebelumnya (kolom cocok & PDDIKTI)
+IJAZAH = 'data/formasi_cpns_2026_sesuai_ijazah.csv'  # hasil analisis ijazah sebelumnya (sumber data PDDIKTI)
 LF = 'vendor/leaflet/'
 csv.field_size_limit(10**9)
 
@@ -217,7 +217,6 @@ for x in csv.DictReader(open(FORMASI, encoding='utf-8-sig')):
     cols['k'].append(int(x['jumlah'] or 0))
     cols['g1'].append(int(x['penghasilan_min'] or 0))
     cols['g2'].append(int(x['penghasilan_max'] or 0))
-    cols['cok'].append(1 if c else 0)
     cols['np'].append(int(x['jumlah_pendidikan'] or 0))
 
 print('formasi:', len(cols['k']), {s: cols['st'].count(i) for s, i in D['st'].items()})

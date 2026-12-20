@@ -15,6 +15,12 @@
   label { display: block; font-size: 12px; font-weight: 600; margin: 8px 0 3px; color: #374151; }
   select, input[type=search] { width: 100%; padding: 6px 8px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; background: #fff; }
   .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  #pendBox { position: absolute; left: 0; right: 0; top: 100%; z-index: 1000; max-height: 300px; overflow: auto; background: #fff; border: 1px solid #d1d5db; border-radius: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.15); margin-top: 2px; font-size: 12px; }
+  #pendBox [role=option] { display: flex; gap: 6px; align-items: center; padding: 5px 8px; cursor: pointer; }
+  #pendBox [role=option] span:nth-child(2) { flex: 1; }
+  #pendBox [role=option]:hover, #pendBox .act { background: #eff6ff; }
+  .chip { display: inline-flex; align-items: center; gap: 4px; margin: 4px 4px 0 0; padding: 2px 4px 2px 8px; border-radius: 12px; border: 1px solid #93c5fd; background: #eff6ff; color: #1e40af; font-size: 11px; cursor: pointer; }
+  .chip:hover { background: #dbeafe; }
   .chk { font-weight: 400; display: flex; gap: 6px; align-items: center; margin-top: 6px; }
   .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
   .stat { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 8px; }
@@ -66,7 +72,12 @@
       <select id="fGaji"><option value="0">Berapa saja</option><option value="5000000">Rp5 jt</option><option value="7000000">Rp7 jt</option><option value="9000000">Rp9 jt</option><option value="12000000">Rp12 jt</option></select></div>
   </div>
   <label for="fPend">Kualifikasi pendidikan (prodi)</label>
-  <input id="fPend" type="search" placeholder="mis. teknik informatika, s-2 ilmu komputer">
+  <div id="pendWrap" style="position:relative">
+    <input id="fPend" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="pendBox" aria-autocomplete="list"
+      placeholder="ketik lalu centang, bisa lebih dari satu">
+    <div id="pendBox" role="listbox" aria-multiselectable="true" aria-label="Daftar prodi" hidden></div>
+  </div>
+  <div id="chips" aria-live="polite"></div>
   <label for="fQ">Cari jabatan / unit / lokasi</label>
   <input id="fQ" type="search" placeholder="mis. pranata komputer, Brebes">
   <div class="row2">
@@ -78,7 +89,6 @@
       <select id="fSt"><option value="">Semua</option><option value="daerah">Kab/kota</option><option value="provinsi">Ibu kota provinsi</option><option value="pusat">Pusat (Jakarta)</option><option value="tak_spesifik">Tak spesifik</option></select></div>
     <div id="wPdd" hidden><label for="fPdd">PDDIKTI dosen belum PNS</label><select id="fPdd"><option value="">Semua</option><option value="ada">≥ 1 dosen belum PNS</option><option value="0">0 dosen belum PNS</option><option value="data">Ada data PDDIKTI</option></select></div>
   </div>
-  <label class="chk"><input type="checkbox" id="fCok"> Hanya yang cocok ijazah saya (D-IV/S-2 Informatika)</label>
 
   <div class="stats">
     <div class="stat"><b id="sFor">0</b><span>formasi (baris)</span></div>
@@ -163,17 +173,18 @@ function matchSet(col, q) { // indeks kamus yang memuat q, dihitung sekali per k
 }
 function filtered(withLoc) {
   const f = { pg: $('fPg').value, jf: $('fJf').value, ins: $('fIns').value, jen: $('fJen').value, pdd: $('fPdd').value,
-    st: $('fSt').value, gaji: +$('fGaji').value, cok: $('fCok').checked, prov: $('fProv').value, kab: $('fKab').value };
-  const q = $('fQ').value.trim().toLowerCase(), pq = $('fPend').value.trim().toLowerCase();
+    st: $('fSt').value, gaji: +$('fGaji').value, prov: $('fProv').value, kab: $('fKab').value };
+  const q = $('fQ').value.trim().toLowerCase();
   const sJab = matchSet('jab', q), sLok = matchSet('lok', q), sKab = q ? new Set(DICT.kab.map((k, i) => KAB[k].nama.toLowerCase().includes(q) ? i : -1)) : null;
-  const sPend = matchSet('pend', pq);
+  // formasi lolos bila menerima salah satu prodi terpilih (OR)
+  const sPend = selPend.size ? new Set(PEND_SPLIT.map((ps, j) => ps.some(p => selPend.has(p)) ? j : -1).filter(j => j >= 0)) : null;
   const out = [];
   for (let i = 0; i < N; i++) {
     if (f.pg && v('pg', i) !== f.pg || f.jf && v('jf', i) !== f.jf || f.ins && v('ins', i) !== f.ins) continue;
     if (f.jen && !v('jen', i).split(' | ').includes(f.jen)) continue;
     const pd = v('pdd', i);
     if (f.pdd && (pd === '' || f.pdd === 'ada' && !(+pd >= 1) || f.pdd === '0' && pd !== '0')) continue;
-    if (f.st && v('st', i) !== f.st || f.cok && !C.cok[i] || C.g1[i] < f.gaji) continue;
+    if (f.st && v('st', i) !== f.st || C.g1[i] < f.gaji) continue;
     if (sJab && !sJab.has(C.jab[i]) && !sLok.has(C.lok[i]) && !sKab.has(C.kab[i])) continue;
     if (sPend && !sPend.has(C.pend[i])) continue;
     if (withLoc && (f.prov || f.kab) && v('st', i) === 'tak_spesifik') continue;
@@ -238,7 +249,7 @@ function card(i) {
     <div>📍 ${st === 'tak_spesifik' ? 'Lintas wilayah' : `${esc(k.nama)}, ${esc(k.prov)}`}${st !== 'daerah' ? ` <span class="tag w">${ST[st]}</span>` : ''}</div>
     <div><span class="tag g">🎓 ${C.np[i]} kualifikasi pendidikan</span><span class="tag">${esc(v('jen', i))}</span>
     <span class="tag">${esc(v('pg', i))}</span><span class="tag">${esc(v('jf', i))}</span>
-    ${C.cok[i] ? '<span class="tag g">cocok ijazah</span>' : ''}${pd !== '' ? `<span class="tag ${+pd ? 'r' : ''}">PDDIKTI: ${pd} dosen belum PNS</span>` : ''}
+    ${pd !== '' ? `<span class="tag ${+pd ? 'r' : ''}">PDDIKTI: ${pd} dosen belum PNS</span>` : ''}
     ${C.g1[i] ? `<span class="m">${rp(C.g1[i])}–${rp(C.g2[i])}</span>` : ''}</div></button>`;
 }
 function renderList() {
@@ -270,7 +281,6 @@ function detail(i) {
     ['Penempatan (peta)', v('st', i) === 'tak_spesifik' ? 'Lintas wilayah — tidak dipetakan' : `${k.nama}, ${k.prov} — ${ST[v('st', i)]}`], ['Jenjang pendidikan', v('jen', i)],
     ['Batas usia', v('usia', i) + ' tahun'], ['Penghasilan', C.g1[i] ? `${rp(C.g1[i])} – ${rp(C.g2[i])}` : '-'],
     ['Butuh STR', v('str', i) === '1' ? 'Ya' : 'Tidak'], ['Terbuka untuk disabilitas', v('dis', i) === '1' ? 'Ya' : 'Tidak'],
-    ...(C.cok[i] ? [['Cocok ijazah saya', 'Ya']] : []),
     ...(pd !== '' ? [['PDDIKTI dosen belum PNS', `${pd} dari ${v('pdj', i)} dosen (${v('pdp', i)})`]] : []),
   ];
   $('dTitle').textContent = v('jab', i);
@@ -286,13 +296,68 @@ $('dClose').addEventListener('click', () => $('dlg').close());
 $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) $('dlg').close(); });
 
 // ---------- event ----------
-['fPg', 'fJf', 'fIns', 'fGaji', 'fPdd', 'fSt', 'fCok', 'fKab'].forEach(id => $(id).addEventListener('change', () => render()));
+['fPg', 'fJf', 'fIns', 'fGaji', 'fPdd', 'fSt', 'fKab'].forEach(id => $(id).addEventListener('change', () => render()));
 $('fJen').addEventListener('change', () => { syncPdd(); render(); });
 $('fProv').addEventListener('change', () => { fillKab(); render(true); });
-let tm; ['fQ', 'fPend'].forEach(id => $(id).addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(render, 250); }));
+let tm; $('fQ').addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(render, 250); });
+
+// ---------- kualifikasi pendidikan: cari & pilih banyak ----------
+const PEND_SPLIT = DICT.pend.map(s => s.split(' | '));
+const PRODI = {};
+for (let i = 0; i < N; i++) for (const p of PEND_SPLIT[C.pend[i]]) if (p && p !== '-') PRODI[p] = (PRODI[p] || 0) + 1;
+const PRODI_LIST = Object.keys(PRODI).sort((a, b) => PRODI[b] - PRODI[a] || a.localeCompare(b));
+const selPend = new Set();
+const MAXOPT = 60;
+let pendOpts = [], pendActive = -1;
+function renderChips() {
+  $('chips').innerHTML = [...selPend].map(p => `<button class="chip" data-p="${esc(p)}" aria-label="Hapus ${esc(p)}">${esc(p)} <span aria-hidden="true">✕</span></button>`).join('')
+    + (selPend.size > 1 ? '<button class="chip" data-clear style="border-color:#d1d5db;background:#fff;color:#374151">hapus semua</button>' : '');
+}
+function openPend() {
+  const words = $('fPend').value.trim().toLowerCase().split(/\s+/).filter(Boolean);  // semua kata harus ada
+  const hits = PRODI_LIST.filter(p => { const l = p.toLowerCase(); return words.every(w => l.includes(w)); });
+  pendOpts = hits.slice(0, MAXOPT);
+  pendActive = Math.min(pendActive, pendOpts.length - 1);
+  $('pendBox').innerHTML = (pendOpts.length ? pendOpts.map((p, j) => `<div role="option" id="po${j}" data-j="${j}" aria-selected="${selPend.has(p)}" class="${j === pendActive ? 'act' : ''}">
+      <input type="checkbox" tabindex="-1" ${selPend.has(p) ? 'checked' : ''}> <span>${esc(p)}</span> <span class="m">${PRODI[p].toLocaleString('id')}</span></div>`).join('')
+    : '<div class="m" style="padding:6px 8px">Tidak ada prodi yang cocok</div>')
+    + (hits.length > MAXOPT ? `<div class="m" style="padding:6px 8px">… ${(hits.length - MAXOPT).toLocaleString('id')} lainnya, perjelas pencarian</div>` : '');
+  $('pendBox').hidden = false;
+  $('fPend').setAttribute('aria-expanded', 'true');
+  $('fPend').setAttribute('aria-activedescendant', pendActive >= 0 ? 'po' + pendActive : '');
+  $('po' + pendActive)?.scrollIntoView({ block: 'nearest' });
+}
+function closePend() { $('pendBox').hidden = true; pendActive = -1; $('fPend').setAttribute('aria-expanded', 'false'); }
+function togglePend(p) {
+  selPend.has(p) ? selPend.delete(p) : selPend.add(p);
+  renderChips(); openPend(); render();
+}
+$('fPend').addEventListener('input', () => { pendActive = -1; openPend(); $('pendBox').scrollTop = 0; });
+$('fPend').addEventListener('focus', openPend);
+$('fPend').addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    e.preventDefault();
+    if ($('pendBox').hidden) openPend();
+    pendActive = Math.max(0, Math.min(pendOpts.length - 1, pendActive + (e.key === 'ArrowDown' ? 1 : -1)));
+    openPend();
+  } else if (e.key === 'Enter') {
+    e.preventDefault();
+    const p = pendOpts[pendActive >= 0 ? pendActive : 0];
+    if (p) togglePend(p);
+  } else if (e.key === 'Escape') { e.preventDefault(); closePend(); }  // jangan kosongkan teks
+});
+$('pendBox').addEventListener('mousedown', e => e.preventDefault());  // jaga fokus di kotak cari
+$('pendBox').addEventListener('click', e => { const o = e.target.closest('[data-j]'); if (o) togglePend(pendOpts[+o.dataset.j]); });
+// composedPath: target bisa sudah terlepas dari DOM karena daftar dirender ulang setelah klik
+document.addEventListener('click', e => { if (!e.composedPath().includes($('pendWrap'))) closePend(); });
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  b.hasAttribute('data-clear') ? selPend.clear() : selPend.delete(b.dataset.p);
+  renderChips(); render();
+});
 $('reset').addEventListener('click', () => {
-  ['fPg', 'fJf', 'fIns', 'fJen', 'fPdd', 'fSt', 'fQ', 'fPend', 'fProv'].forEach(id => $(id).value = ''); syncPdd();
-  $('fGaji').value = '0'; $('fCok').checked = false; fillKab(); render(true);
+  ['fPg', 'fJf', 'fIns', 'fJen', 'fPdd', 'fSt', 'fQ', 'fPend', 'fProv'].forEach(id => $(id).value = ''); syncPdd(); selPend.clear(); renderChips(); closePend();
+  $('fGaji').value = '0'; fillKab(); render(true);
 });
 render();
 
