@@ -718,6 +718,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 <aside>
   <h1>Peta Penempatan Formasi CASN 2026</h1>
   <div class="sub">Seluruh formasi SSCASN 2026. Warna = total kebutuhan per provinsi, titik = per kabupaten/kota. Formasi pusat ditaruh di Jakarta Pusat.</div>
+  <div class="m" id="visit" hidden style="font-size:12px;margin-bottom:6px">👁 <b id="visitN"></b> kunjungan</div>
 
   <div class="row2">
     <div><label for="fPg">Jenis pengadaan</label><select id="fPg"><option value="">Semua</option></select></div>
@@ -960,6 +961,21 @@ $('reset').addEventListener('click', () => {
   $('fGaji').value = '0'; $('fCok').checked = false; fillKab(); render(true);
 });
 render();
+
+// ---------- counter pengunjung (abacus.jasoncameron.dev, tanpa akun) ----------
+// shortcut: counter publik tanpa proteksi, bisa digelembungkan siapa saja; ganti ke Vercel KV/Upstash kalau butuh akurat
+(async () => {
+  const URL_ = 'https://abacus.jasoncameron.dev/', KEY = 'sscasn2026-peta/kunjungan';
+  const hit = location.protocol !== 'file:' && !sessionStorage.getItem('dihitung');  // 1x per sesi, file lokal tidak dihitung
+  try {
+    const r = await fetch(URL_ + (hit ? 'hit/' : 'get/') + KEY);
+    if (!r.ok) return;
+    const { value } = await r.json();
+    if (hit) sessionStorage.setItem('dihitung', '1');
+    $('visitN').textContent = (+value || 0).toLocaleString('id');
+    $('visit').hidden = false;
+  } catch { /* layanan counter tidak tersedia: sembunyikan saja */ }
+})();
 </script>
 </body>
 </html>

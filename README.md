@@ -9,6 +9,8 @@ Peta penempatan formasi CASN 2026 (SSCASN): 30.695 formasi, warna per provinsi d
 - Filter: jenis pengadaan, jenis formasi, instansi, jenjang pendidikan, penghasilan, kualifikasi pendidikan (prodi), jabatan/unit/lokasi, provinsi, kab/kota, tingkat lokasi, cocok ijazah, dan PDDIKTI dosen belum PNS (muncul saat jenjang S-2 dipilih).
 - Kartu formasi menampilkan jumlah kualifikasi pendidikan. Klik kartu untuk melihat detail lengkap (kualifikasi, uraian tugas, persyaratan).
 
+- Counter pengunjung via [Abacus](https://abacus.jasoncameron.dev) (gratis, tanpa akun). Dihitung sekali per sesi browser; membuka file lokal tidak menambah hitungan.
+
 ## Penentuan lokasi
 Kab/kota ditebak dari teks `lokasi_formasi` ("KAB. X", nama kota, kampus, RSUD, POLDA, taman nasional, dll.):
 - Kantor tingkat provinsi → ibu kota provinsi.
