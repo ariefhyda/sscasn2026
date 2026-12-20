@@ -6,7 +6,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 GIS = 'data/gis/'
 FORMASI = 'data/formasi_sscasn_2026.csv'
-IJAZAH = 'data/formasi_cpns_2026_sesuai_ijazah.csv'  # hasil analisis ijazah sebelumnya (kolom cocok & titipan)
+IJAZAH = 'data/formasi_cpns_2026_sesuai_ijazah.csv'  # hasil analisis ijazah sebelumnya (kolom cocok & PDDIKTI)
 LF = 'vendor/leaflet/'
 csv.field_size_limit(10**9)
 
@@ -205,10 +205,12 @@ cols = collections.defaultdict(list)
 for x in csv.DictReader(open(FORMASI, encoding='utf-8-sig')):
     kid, st = lokasi(x['lokasi_formasi'])
     c = ijz.get(x['id'])
+    s2 = c and 'S-2' in x['group_pendidikan'].split(' | ')  # PDDIKTI hanya untuk formasi S-2
     for col, v in (('kab', kid), ('st', st), ('ins', x['instansi']), ('jab', x['nama_jabatan']),
                    ('pg', x['jenis_pengadaan']), ('jf', x['jenis_formasi']), ('jen', x['group_pendidikan'] or '-'),
                    ('pend', x['nama_pendidikan'] or '-'), ('lok', x['lokasi_formasi']),
-                   ('tit', c['indikasi_titipan'] if c else ''), ('ev', x['nama_event']), ('kd', x['jabatan_kode']),
+                   ('pdd', c['pddikti_indikasi_nonpns'] if s2 else ''), ('pdj', c['pddikti_jml_dosen'] if s2 else ''),
+                   ('pdp', c['pddikti_prodi'] if s2 else ''), ('ev', x['nama_event']), ('kd', x['jabatan_kode']),
                    ('job', x['jobdesc']), ('syr', x['persyaratan']), ('usia', f"{x['usia_min']}–{x['usia_max']}"),
                    ('str', x['is_butuh_str'] or '0'), ('dis', x['is_disabilitas'] or '0')):
         cols[col].append(code(col, v))

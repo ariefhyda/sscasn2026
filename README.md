@@ -6,7 +6,7 @@ Peta penempatan formasi CASN 2026 (SSCASN): 30.695 formasi, warna per provinsi d
 
 ## Fitur
 - Warna provinsi = total kebutuhan. Titik oranye = kebutuhan per kab/kota. Klik provinsi/titik untuk memfilter.
-- Filter: jenis pengadaan, jenis formasi, instansi, jenjang pendidikan, penghasilan, kualifikasi pendidikan (prodi), jabatan/unit/lokasi, provinsi, kab/kota, tingkat lokasi, indikasi titipan, cocok ijazah.
+- Filter: jenis pengadaan, jenis formasi, instansi, jenjang pendidikan, penghasilan, kualifikasi pendidikan (prodi), jabatan/unit/lokasi, provinsi, kab/kota, tingkat lokasi, cocok ijazah, dan PDDIKTI dosen belum PNS (muncul saat jenjang S-2 dipilih).
 - Kartu formasi menampilkan jumlah kualifikasi pendidikan. Klik kartu untuk melihat detail lengkap (kualifikasi, uraian tugas, persyaratan).
 
 ## Penentuan lokasi
@@ -26,7 +26,7 @@ Butuh Python 3 saja (tanpa library tambahan). Isi folder:
 - `build.py`: pemetaan lokasi + menyusun `index.html`.
 - `template.html`: halaman (Leaflet + filter).
 - `data/formasi_sscasn_2026.csv`: seluruh formasi SSCASN 2026.
-- `data/formasi_cpns_2026_sesuai_ijazah.csv`: formasi yang cocok ijazah D-IV/S-2 Informatika (kolom "cocok ijazah" dan "indikasi titipan").
+- `data/formasi_cpns_2026_sesuai_ijazah.csv`: formasi yang cocok ijazah D-IV/S-2 Informatika (kolom "cocok ijazah" dan hasil cek PDDIKTI: jumlah dosen prodi yang terindikasi belum PNS, khusus formasi S-2).
 - `data/gis/`: batas 38 provinsi, centroid desa/kelurahan, indeks kab/kota.
 - `vendor/leaflet/`: Leaflet 1.9.4 (lisensi BSD-2, lihat `vendor/leaflet/LICENSE`).
 
