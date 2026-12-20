@@ -29,3 +29,6 @@ Butuh Python 3 saja (tanpa library tambahan). Isi folder:
 - `data/formasi_cpns_2026_sesuai_ijazah.csv`: formasi yang cocok ijazah D-IV/S-2 Informatika (kolom "cocok ijazah" dan "indikasi titipan").
 - `data/gis/`: batas 38 provinsi, centroid desa/kelurahan, indeks kab/kota.
 - `vendor/leaflet/`: Leaflet 1.9.4 (lisensi BSD-2, lihat `vendor/leaflet/LICENSE`).
+
+## Deploy (Vercel)
+Import repo ini di Vercel tanpa build command atau framework (Other/static). `.vercelignore` membuat hanya `index.html` (dan README) yang di-deploy. Setelah data berubah, jalankan `python3 build.py`, lalu commit `index.html`.
