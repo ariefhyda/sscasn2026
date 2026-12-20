@@ -9,6 +9,7 @@ Peta penempatan formasi CASN 2026 (SSCASN): 30.695 formasi, warna per provinsi d
 - Filter: jenis pengadaan, jenis formasi, instansi, jenjang pendidikan, penghasilan, kualifikasi pendidikan (cari dan pilih lebih dari satu prodi), jabatan/unit/lokasi, provinsi, kab/kota, tingkat lokasi, dan PDDIKTI dosen belum PNS (muncul saat jenjang S-2 dipilih).
 - Kartu formasi menampilkan jumlah kualifikasi pendidikan. Klik kartu untuk melihat detail lengkap (kualifikasi, uraian tugas, persyaratan).
 
+- Persaingan instansi: pelamar per kursi tiap instansi (data BKN hingga 18 Des 2026 09.00 WIB via detik.com, `data/pelamar_per_instansi.csv`), tampil di kartu/detail, bisa difilter dan dipakai untuk mengurutkan. Ini rata-rata instansi; jumlah pelamar per formasi tidak dipublikasikan.
 - Counter pengunjung via [Abacus](https://abacus.jasoncameron.dev) (gratis, tanpa akun). Dihitung sekali per sesi browser; membuka file lokal tidak menambah hitungan.
 
 ## Penentuan lokasi

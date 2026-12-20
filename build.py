@@ -6,7 +6,10 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 GIS = 'data/gis/'
 FORMASI = 'data/formasi_sscasn_2026.csv'
-IJAZAH = 'data/formasi_cpns_2026_sesuai_ijazah.csv'  # hasil analisis ijazah sebelumnya (sumber data PDDIKTI)
+IJAZAH = 'data/formasi_cpns_2026_sesuai_ijazah.csv'
+# jumlah pelamar per instansi, BKN via detik.com/sumut d-8803803, data hingga 18 Des 2026 09.00 WIB
+PELAMAR = 'data/pelamar_per_instansi.csv'
+PELAMAR_ASOF = 'BKN, 18 Des 2026 09.00 WIB'  # hasil analisis ijazah sebelumnya (sumber data PDDIKTI)
 LF = 'vendor/leaflet/'
 csv.field_size_limit(10**9)
 
@@ -228,8 +231,18 @@ print('contoh lokasi yang dianggap pusat:')
 for t, n in miss.most_common(40):
     print(f'  {n:4} {t}')
 
+kursi = collections.Counter()
+for i, ins in enumerate(cols['ins']):
+    kursi[ins] += cols['k'][i]
+INS = list(D['ins'])
+pel = {}
+for x in csv.DictReader(open(PELAMAR, encoding='utf-8-sig')):
+    assert x['instansi'] in D['ins'], 'instansi tidak ada di data formasi: ' + x['instansi']
+    n = kursi[D['ins'][x['instansi']]]
+    pel[x['instansi']] = dict(p=int(x['pelamar']), s=int(x['submit']), kursi=n)
+print('rasio pelamar/kursi:', {k[:20]: round(v['p'] / v['kursi'], 1) for k, v in sorted(pel.items(), key=lambda t: t[1]['p'] / t[1]['kursi'])})
 data = dict(cols={k: v for k, v in cols.items()}, dict={k: list(d) for k, d in D.items()},
-            kab={k: v for k, v in KAB.items()})
+            kab={k: v for k, v in KAB.items()}, pelamar=pel, pelamar_asof=PELAMAR_ASOF)
 html = open('template.html').read()
 html = html.replace('/*LEAFLET_CSS*/', open(LF + 'leaflet.css').read()).replace('/*LEAFLET_JS*/', open(LF + 'leaflet.js').read())
 html = html.replace('/*GEO*/null', json.dumps(geo, separators=(',', ':'))).replace('/*DATA*/null', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
